@@ -1054,7 +1054,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 5,
+    "popularity": 6,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/games/c3b/c3bc70310175785b0c9d7bfc93624d5f.jpg",
     "screenshots": [
@@ -1391,36 +1391,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_868088",
-    "name": "Silent Hill Townfall",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC",
-      "PS5"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-24"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-24"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 4,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/d1c/d1c4e52d3084231530fcab5d90033d42.jpg",
-    "screenshots": [],
-    "desc": "silent hill townfall",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_802010",
     "name": "Nivalis",
     "type": "release",
@@ -1456,6 +1426,36 @@
       "https://media.rawg.io/media/screenshots/696/696638dca1d39d65168401c821f28519.jpg"
     ],
     "desc": "nivalis",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_868088",
+    "name": "Silent Hill Townfall",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-24"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-24"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 4,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/d1c/d1c4e52d3084231530fcab5d90033d42.jpg",
+    "screenshots": [],
+    "desc": "silent hill townfall",
     "source": "rawg_auto"
   },
   {
@@ -1779,6 +1779,40 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1018090",
+    "name": "Final Fantasy VII: Revelation",
+    "type": "release",
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox",
+      "Switch"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2027-04-08"
+      },
+      {
+        "region": "CN",
+        "date": "2027-04-08"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 3,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg"
+    ],
+    "desc": "final fantasy vii revelations",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018058",
     "name": "Until Dawn 2",
     "type": "release",
@@ -1842,40 +1876,6 @@
       "https://media.rawg.io/media/screenshots/a7a/a7aed08ad87bacbc7b6b7bec1aba4094.jpg"
     ],
     "desc": "the adventures of elliot the millenium tales",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018090",
-    "name": "Final Fantasy VII: Revelation",
-    "type": "release",
-    "genres": [
-      "RPG"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox",
-      "Switch"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2027-04-08"
-      },
-      {
-        "region": "CN",
-        "date": "2027-04-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 2,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/75c/75c97cd1d18ab97cf21bf0bd8a4ef205.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/bd6/bd6f13e500300836b12916ff162c87cb.jpg"
-    ],
-    "desc": "final fantasy vii revelations",
     "source": "rawg_auto"
   },
   {
@@ -4110,6 +4110,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020421",
+    "name": "Warhammer Survivors",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-09"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-09"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b2c/b2ccfc1e4826c729a27b2b4a46e0dead.jpg",
+      "https://media.rawg.io/media/screenshots/116/1169d241eafac786f2f19cb169f643dc.jpg",
+      "https://media.rawg.io/media/screenshots/8bd/8bddb07a3da5fc0e71b16eae6cde218c.jpg",
+      "https://media.rawg.io/media/screenshots/e71/e71cd3dbf1f21612a1e559de0379b6ac.jpg",
+      "https://media.rawg.io/media/screenshots/a4d/a4da970f3ee608e8dc12daa70663d535.jpg",
+      "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg"
+    ],
+    "desc": "warhammer survivors",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018271",
     "name": "Grim Dawn - Fangs of Asterkarn",
     "type": "release",
@@ -4468,42 +4504,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020421",
-    "name": "Warhammer Survivors",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-09"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-09"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b2c/b2ccfc1e4826c729a27b2b4a46e0dead.jpg",
-      "https://media.rawg.io/media/screenshots/116/1169d241eafac786f2f19cb169f643dc.jpg",
-      "https://media.rawg.io/media/screenshots/8bd/8bddb07a3da5fc0e71b16eae6cde218c.jpg",
-      "https://media.rawg.io/media/screenshots/e71/e71cd3dbf1f21612a1e559de0379b6ac.jpg",
-      "https://media.rawg.io/media/screenshots/a4d/a4da970f3ee608e8dc12daa70663d535.jpg",
-      "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg"
-    ],
-    "desc": "warhammer survivors",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019804",
     "name": "Apocalypter",
     "type": "release",
@@ -4710,42 +4710,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020852",
-    "name": "Potato Please",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/5b8/5b8f43d7748c9815430431627d43f974.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/7bb/7bb6abe9724ae9506eed37cfeefa40e5.jpg",
-      "https://media.rawg.io/media/screenshots/3fb/3fbb00fd04e744ad4370754216de1b5a.jpg",
-      "https://media.rawg.io/media/screenshots/54c/54c78572f4671d32691ebc7438401b57.jpg",
-      "https://media.rawg.io/media/screenshots/5c6/5c679aecac98dbaa749f0768f5fdae0d.jpg",
-      "https://media.rawg.io/media/screenshots/748/748cd1f2097d3264a124794edd8e252f.jpg",
-      "https://media.rawg.io/media/screenshots/5b8/5b8f43d7748c9815430431627d43f974.jpg"
-    ],
-    "desc": "potato please",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020854",
     "name": "Cozy Game Restoration",
     "type": "release",
@@ -4779,6 +4743,42 @@
       "https://media.rawg.io/media/screenshots/4f1/4f161ef0df895dd2a074f0b31b18d6f1.jpg"
     ],
     "desc": "cozy game restoration",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020852",
+    "name": "Potato Please",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/5b8/5b8f43d7748c9815430431627d43f974.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/7bb/7bb6abe9724ae9506eed37cfeefa40e5.jpg",
+      "https://media.rawg.io/media/screenshots/3fb/3fbb00fd04e744ad4370754216de1b5a.jpg",
+      "https://media.rawg.io/media/screenshots/54c/54c78572f4671d32691ebc7438401b57.jpg",
+      "https://media.rawg.io/media/screenshots/5c6/5c679aecac98dbaa749f0768f5fdae0d.jpg",
+      "https://media.rawg.io/media/screenshots/748/748cd1f2097d3264a124794edd8e252f.jpg",
+      "https://media.rawg.io/media/screenshots/5b8/5b8f43d7748c9815430431627d43f974.jpg"
+    ],
+    "desc": "potato please",
     "source": "rawg_auto"
   },
   {
@@ -5161,6 +5161,43 @@
     "cover": "",
     "screenshots": [],
     "desc": "arms of god",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_802450",
+    "name": "COP BASTARD",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-28"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-28"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/985/98584b5b6dbd388a148612d54e5ceb5b.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d4e/d4ea68519ffc1cb760deeeb081661380.jpg",
+      "https://media.rawg.io/media/screenshots/fb6/fb66aff819b55746e343c857aa396458.jpg",
+      "https://media.rawg.io/media/screenshots/349/349076c78c34d42ead75fbbee1936dcf.jpg",
+      "https://media.rawg.io/media/screenshots/f05/f05a0dfe5a53811660795d324cb150b9.jpg",
+      "https://media.rawg.io/media/screenshots/cfe/cfe77996aea8c8b0fdb256a2a9dd7982.jpg",
+      "https://media.rawg.io/media/screenshots/251/2514ccd2ebad2c9ffab7a2ec0c26f34b.jpg"
+    ],
+    "desc": "cop bastard",
     "source": "rawg_auto"
   },
   {
@@ -6208,6 +6245,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019994",
+    "name": "The Message from Deep Space",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-29"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-29"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/4b2/4b20206fc48d05208ff5ca865905ae47.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b19/b19e6023835a134602aa38857837c735.jpg",
+      "https://media.rawg.io/media/screenshots/300/300519a0b33394f79828607bc4ba5da1.jpg",
+      "https://media.rawg.io/media/screenshots/3c2/3c247f023d0777bae57b515a3453427f.jpg",
+      "https://media.rawg.io/media/screenshots/4de/4de70fee893a8d98c563ec33a7a04f76.jpg",
+      "https://media.rawg.io/media/screenshots/5d8/5d87f549c664c6c21d14b847ffbf3a1c.jpg",
+      "https://media.rawg.io/media/screenshots/4b2/4b20206fc48d05208ff5ca865905ae47.jpg"
+    ],
+    "desc": "the message from deep space",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019762",
     "name": "Tellyport",
     "type": "release",
@@ -6563,43 +6636,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_802450",
-    "name": "COP BASTARD",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-28"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-28"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/985/98584b5b6dbd388a148612d54e5ceb5b.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/d4e/d4ea68519ffc1cb760deeeb081661380.jpg",
-      "https://media.rawg.io/media/screenshots/fb6/fb66aff819b55746e343c857aa396458.jpg",
-      "https://media.rawg.io/media/screenshots/349/349076c78c34d42ead75fbbee1936dcf.jpg",
-      "https://media.rawg.io/media/screenshots/f05/f05a0dfe5a53811660795d324cb150b9.jpg",
-      "https://media.rawg.io/media/screenshots/cfe/cfe77996aea8c8b0fdb256a2a9dd7982.jpg",
-      "https://media.rawg.io/media/screenshots/251/2514ccd2ebad2c9ffab7a2ec0c26f34b.jpg"
-    ],
-    "desc": "cop bastard",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020843",
     "name": "Fish Lab",
     "type": "release",
@@ -6742,6 +6778,42 @@
       "https://media.rawg.io/media/screenshots/2c4/2c4c3994cbd16c3ace2629f23dece1bc.jpg"
     ],
     "desc": "glasshouse demo",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020865",
+    "name": "RetroSpace (2026)",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-01"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-01"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/117/1177a17173f2924c1bb8dc5027f6621b.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/71f/71f09acde13c1739178bfdffa212d21c.jpg",
+      "https://media.rawg.io/media/screenshots/2f7/2f7ffb30b68dd9227724d1b099a0cc7d.jpg",
+      "https://media.rawg.io/media/screenshots/b31/b315eab6ae6980aa2381c1d797fc7da8.jpg",
+      "https://media.rawg.io/media/screenshots/485/485fb808587adabe0c3e63a80b00692b.jpg",
+      "https://media.rawg.io/media/screenshots/b75/b75f18c5281729dc8f158beea115d7ab.jpg",
+      "https://media.rawg.io/media/screenshots/434/434dd849a52933c5ad44b4e6b89e51af.jpg"
+    ],
+    "desc": "retrospace 2026",
     "source": "rawg_auto"
   },
   {
@@ -9315,40 +9387,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018440",
-    "name": "Swan Song (2026)",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-04"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-04"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/6c1/6c11e5380b0523c2d3dfdb96409a5b8b.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b14/b14bedfbc22f81b238df72ba3dbe3358.jpg",
-      "https://media.rawg.io/media/screenshots/a54/a54a7a304354f58e76b9e548a98ab571.jpg",
-      "https://media.rawg.io/media/screenshots/fd9/fd94967056f58d44a8de4029d2a31fd2.jpg",
-      "https://media.rawg.io/media/screenshots/6c1/6c11e5380b0523c2d3dfdb96409a5b8b.jpg"
-    ],
-    "desc": "swan song 2026",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019480",
     "name": "The Dream Of A Cockspur",
     "type": "release",
@@ -9821,42 +9859,6 @@
       "https://media.rawg.io/media/screenshots/799/79966c520a77190d30124cb06780f274.jpg"
     ],
     "desc": "the walking dead streets of survival",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019994",
-    "name": "The Message from Deep Space",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-29"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-29"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/4b2/4b20206fc48d05208ff5ca865905ae47.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b19/b19e6023835a134602aa38857837c735.jpg",
-      "https://media.rawg.io/media/screenshots/300/300519a0b33394f79828607bc4ba5da1.jpg",
-      "https://media.rawg.io/media/screenshots/3c2/3c247f023d0777bae57b515a3453427f.jpg",
-      "https://media.rawg.io/media/screenshots/4de/4de70fee893a8d98c563ec33a7a04f76.jpg",
-      "https://media.rawg.io/media/screenshots/5d8/5d87f549c664c6c21d14b847ffbf3a1c.jpg",
-      "https://media.rawg.io/media/screenshots/4b2/4b20206fc48d05208ff5ca865905ae47.jpg"
-    ],
-    "desc": "the message from deep space",
     "source": "rawg_auto"
   },
   {
@@ -11202,42 +11204,6 @@
       "https://media.rawg.io/media/screenshots/1b2/1b2dd87d8ab382cc75ba2d9fadb4f05d.jpg"
     ],
     "desc": "gennady",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020865",
-    "name": "RetroSpace (2026)",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-01"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-01"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/117/1177a17173f2924c1bb8dc5027f6621b.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/71f/71f09acde13c1739178bfdffa212d21c.jpg",
-      "https://media.rawg.io/media/screenshots/2f7/2f7ffb30b68dd9227724d1b099a0cc7d.jpg",
-      "https://media.rawg.io/media/screenshots/b31/b315eab6ae6980aa2381c1d797fc7da8.jpg",
-      "https://media.rawg.io/media/screenshots/485/485fb808587adabe0c3e63a80b00692b.jpg",
-      "https://media.rawg.io/media/screenshots/b75/b75f18c5281729dc8f158beea115d7ab.jpg",
-      "https://media.rawg.io/media/screenshots/434/434dd849a52933c5ad44b4e6b89e51af.jpg"
-    ],
-    "desc": "retrospace 2026",
     "source": "rawg_auto"
   },
   {
@@ -14195,6 +14161,41 @@
     "cover": "",
     "screenshots": [],
     "desc": "starsandisland modkit",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018391",
+    "name": "Bust a Nut! A Game About Raising Cocks",
+    "type": "release",
+    "genres": [
+      "MMO"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-27"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-27"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/8ee/8eeec0be81479fbb424aa7efaba196b8.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d6a/d6a12fcf5026df5d78728ba2dae2f9b5.jpg",
+      "https://media.rawg.io/media/screenshots/80b/80b00c572cd0ad0b9daa14af77a658af.jpg",
+      "https://media.rawg.io/media/screenshots/960/9609a4aca369cacd825b1358646a6ebd.jpg",
+      "https://media.rawg.io/media/screenshots/a59/a59c12b23276abf8676f0ac9e831a39f.jpg",
+      "https://media.rawg.io/media/screenshots/8ee/8eeec0be81479fbb424aa7efaba196b8.jpg"
+    ],
+    "desc": "bust a nut a game about raising cocks",
     "source": "rawg_auto"
   }
 ]
