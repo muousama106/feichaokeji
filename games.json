@@ -505,7 +505,7 @@
     ],
     "expectScore": 4,
     "scoreSource": "RAWG用户",
-    "popularity": 17,
+    "popularity": 18,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/screenshots/990/99088f6f170459244defd7afd9fce096.jpg",
     "screenshots": [
@@ -1065,37 +1065,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018045",
-    "name": "God of War Laufey",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PS5"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2027-05-20"
-      },
-      {
-        "region": "CN",
-        "date": "2027-05-20"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 5,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/6dc/6dc941f6e619f59ec849d7f681e72c46.jpg"
-    ],
-    "desc": "god of war laufey",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1004513",
     "name": "End of Abyss",
     "type": "release",
@@ -1131,6 +1100,37 @@
       "https://media.rawg.io/media/screenshots/7ba/7baacc4780d3199810acffba636c0f9f.jpg"
     ],
     "desc": "end of abyss",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018045",
+    "name": "God of War Laufey",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PS5"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2027-05-20"
+      },
+      {
+        "region": "CN",
+        "date": "2027-05-20"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 5,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6dc/6dc941f6e619f59ec849d7f681e72c46.jpg"
+    ],
+    "desc": "god of war laufey",
     "source": "rawg_auto"
   },
   {
@@ -1528,6 +1528,43 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020263",
+    "name": "The Witcher 3: Wild Hunt — Remastered",
+    "type": "release",
+    "genres": [
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-29"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-29"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 3,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/c96/c96b7a02de70837940f4632d1bef4565.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3f2/3f2e939c784b0789f75d58452fe3be66.jpg",
+      "https://media.rawg.io/media/screenshots/1c2/1c29d8639089cd37247d7cb4d6ebf258.jpg",
+      "https://media.rawg.io/media/screenshots/3ec/3eccaadf2b7f126bf387c338db9a4208.jpg",
+      "https://media.rawg.io/media/screenshots/631/63138ac5a598f7dc92ee1e1d629c3eaf.jpg",
+      "https://media.rawg.io/media/screenshots/30f/30f3cc6939ea4dc81c57be21b1afab45.jpg",
+      "https://media.rawg.io/media/screenshots/34f/34fe63be382221e685e0e084c66fc95e.jpg"
+    ],
+    "desc": "the witcher 3 wild hunt remastered",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018088",
     "name": "1666: Amsterdam",
     "type": "release",
@@ -1562,6 +1599,41 @@
       "https://media.rawg.io/media/screenshots/c56/c56fe0145a3e68010ebf3b7b68260315.jpg"
     ],
     "desc": "1666 amsterdam",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018059",
+    "name": "Rayman Legends Retold",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 3,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
+      "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
+      "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
+    ],
+    "desc": "rayman legends retold",
     "source": "rawg_auto"
   },
   {
@@ -1604,43 +1676,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020263",
-    "name": "The Witcher 3: Wild Hunt — Remastered",
-    "type": "release",
-    "genres": [
-      "动作冒险",
-      "RPG"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-29"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-29"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 3,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/c96/c96b7a02de70837940f4632d1bef4565.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f2/3f2e939c784b0789f75d58452fe3be66.jpg",
-      "https://media.rawg.io/media/screenshots/1c2/1c29d8639089cd37247d7cb4d6ebf258.jpg",
-      "https://media.rawg.io/media/screenshots/3ec/3eccaadf2b7f126bf387c338db9a4208.jpg",
-      "https://media.rawg.io/media/screenshots/631/63138ac5a598f7dc92ee1e1d629c3eaf.jpg",
-      "https://media.rawg.io/media/screenshots/30f/30f3cc6939ea4dc81c57be21b1afab45.jpg",
-      "https://media.rawg.io/media/screenshots/34f/34fe63be382221e685e0e084c66fc95e.jpg"
-    ],
-    "desc": "the witcher 3 wild hunt remastered",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018063",
     "name": "Silver Pines",
     "type": "release",
@@ -1667,41 +1702,6 @@
     "cover": "https://media.rawg.io/media/games/a09/a095493defc44ec3ea6484d9c33209af.jpg",
     "screenshots": [],
     "desc": "silver pines",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018059",
-    "name": "Rayman Legends Retold",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 3,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
-      "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
-      "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
-    ],
-    "desc": "rayman legends retold",
     "source": "rawg_auto"
   },
   {
@@ -2092,8 +2092,8 @@
         "date": "2026-09-21"
       }
     ],
-    "expectScore": null,
-    "scoreSource": "暂无",
+    "expectScore": 4,
+    "scoreSource": "RAWG用户",
     "popularity": 2,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/screenshots/83c/83c07c37053d0d4663a1ed9b6d75ac64.jpg",
@@ -2250,42 +2250,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018386",
-    "name": "Deer and Boy",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox",
-      "Switch"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-23"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-23"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 2,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/dd4/dd41c41d3531f2c4f843d774f67f161c.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3af/3af21032fcc4eddc4977326e8b7f5239.jpg",
-      "https://media.rawg.io/media/screenshots/dd4/dd41c41d3531f2c4f843d774f67f161c.jpg"
-    ],
-    "desc": "deer and boy",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019497",
     "name": "Servant of the Lake",
     "type": "release",
@@ -2319,6 +2283,42 @@
       "https://media.rawg.io/media/screenshots/169/16983887be1563167b019c82be65cebe.jpg"
     ],
     "desc": "servant of the lake",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018386",
+    "name": "Deer and Boy",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox",
+      "Switch"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-23"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-23"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 2,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/dd4/dd41c41d3531f2c4f843d774f67f161c.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3af/3af21032fcc4eddc4977326e8b7f5239.jpg",
+      "https://media.rawg.io/media/screenshots/dd4/dd41c41d3531f2c4f843d774f67f161c.jpg"
+    ],
+    "desc": "deer and boy",
     "source": "rawg_auto"
   },
   {
@@ -3405,6 +3405,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019884",
+    "name": "Bombanana!",
+    "type": "release",
+    "genres": [
+      "模拟经营"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-02"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-02"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/87f/87f93fdc4f0b2a2f0f40b494ac7395ca.jpg",
+    "screenshots": [],
+    "desc": "bombanana",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019333",
     "name": "Moss: The Forgotten Relic",
     "type": "release",
@@ -3674,35 +3703,6 @@
       "https://media.rawg.io/media/screenshots/d53/d53b7e7b003c7a4e8666eea27f252b77.jpg"
     ],
     "desc": "pathogenic",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019884",
-    "name": "Bombanana!",
-    "type": "release",
-    "genres": [
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-02"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-02"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/87f/87f93fdc4f0b2a2f0f40b494ac7395ca.jpg",
-    "screenshots": [],
-    "desc": "bombanana",
     "source": "rawg_auto"
   },
   {
@@ -6347,42 +6347,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1017962",
-    "name": "Atre: Dominance Wars",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-07"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-07"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/f7a/f7a430ca85ac908d75733e8b058ae063.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/443/443b4b5bca4218cb6a3b4123a5dc4058.jpg",
-      "https://media.rawg.io/media/screenshots/18c/18c553b1ad295837f24b61f73961bc2a.jpg",
-      "https://media.rawg.io/media/screenshots/931/931689345dedd9b55a4bc5f6a5ba70fc.jpg",
-      "https://media.rawg.io/media/screenshots/9d3/9d389bb4e3c94d51c1113390266fd8c7.jpg",
-      "https://media.rawg.io/media/screenshots/fec/fecce4de7c934cb7284674725a1ec4a5.jpg",
-      "https://media.rawg.io/media/screenshots/3b5/3b5b9da62f88ecded0fe8c51031dd750.jpg"
-    ],
-    "desc": "atre dominance wars",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018268",
     "name": "Junkster",
     "type": "release",
@@ -6947,6 +6911,42 @@
       "https://media.rawg.io/media/screenshots/54c/54c8708079199482c2dc32a35b1ace12.jpg"
     ],
     "desc": "halloween the game",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020762",
+    "name": "Void Reaver",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-10"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-10"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/b0c/b0c4d5c8d8d268860775c0dfd231e93a.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b2b/b2bb9a61e580c92efd2d39cd80cab199.jpg",
+      "https://media.rawg.io/media/screenshots/5a5/5a59b2303f311af51f7d05eb7b242f35.jpg",
+      "https://media.rawg.io/media/screenshots/72f/72f37fd64060834a3800c3f4910ca65d.jpg",
+      "https://media.rawg.io/media/screenshots/709/7095a60654db3134291f462bd438db93.jpg",
+      "https://media.rawg.io/media/screenshots/6bf/6bff4c157f0ec61ca03a9e1916eec06a.jpg",
+      "https://media.rawg.io/media/screenshots/c65/c65ebf9e07983855e21a79d3064053bb.jpg"
+    ],
+    "desc": "void reaver",
     "source": "rawg_auto"
   },
   {
@@ -9204,6 +9204,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021109",
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "type": "release",
+    "genres": [
+      "策略"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "",
+    "screenshots": [],
+    "desc": "warhammer 40000 dawn of war iv",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018437",
     "name": "Thank You For Your Application",
     "type": "release",
@@ -9345,42 +9374,6 @@
       "https://media.rawg.io/media/screenshots/c60/c60a7079a0f569c150ae14a898786c69.jpg"
     ],
     "desc": "the dream of a cockspur",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019496",
-    "name": "Trading Card Inspector",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-07"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-07"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/e57/e57efe076330f53d9315fa0fa88ee3bb.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/e80/e8063bf0db495c6df340e97dff8c6da1.jpg",
-      "https://media.rawg.io/media/screenshots/1ec/1ecc1b6b1742fe2e3fefdf89517605e1.jpg",
-      "https://media.rawg.io/media/screenshots/04f/04f95b08c6644df10a4159f442f27e07.jpg",
-      "https://media.rawg.io/media/screenshots/a2c/a2c8aae40a1b5569de30fabd5c65fde1.jpg",
-      "https://media.rawg.io/media/screenshots/1fa/1fac02c4a0cab5ceef279ab4e50ee6d9.jpg",
-      "https://media.rawg.io/media/screenshots/e57/e57efe076330f53d9315fa0fa88ee3bb.jpg"
-    ],
-    "desc": "trading card inspector",
     "source": "rawg_auto"
   },
   {
@@ -12708,42 +12701,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020762",
-    "name": "Void Reaver",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-10"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-10"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/b0c/b0c4d5c8d8d268860775c0dfd231e93a.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b2b/b2bb9a61e580c92efd2d39cd80cab199.jpg",
-      "https://media.rawg.io/media/screenshots/5a5/5a59b2303f311af51f7d05eb7b242f35.jpg",
-      "https://media.rawg.io/media/screenshots/72f/72f37fd64060834a3800c3f4910ca65d.jpg",
-      "https://media.rawg.io/media/screenshots/709/7095a60654db3134291f462bd438db93.jpg",
-      "https://media.rawg.io/media/screenshots/6bf/6bff4c157f0ec61ca03a9e1916eec06a.jpg",
-      "https://media.rawg.io/media/screenshots/c65/c65ebf9e07983855e21a79d3064053bb.jpg"
-    ],
-    "desc": "void reaver",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019381",
     "name": "SOMBRAS: negative frames",
     "type": "release",
@@ -14196,6 +14153,44 @@
       "https://media.rawg.io/media/screenshots/1d5/1d5a50e4e6a0f174ddedbc4b94df4407.jpg"
     ],
     "desc": "just a stroll in the forest",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019042",
+    "name": "Water Truck Simulator",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-19"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-19"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/2e4/2e4a9a964bb2fd323a14c49fbd32ff1f.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6b1/6b1bbbacf8b7d74b00febc24cc9a600f.jpg",
+      "https://media.rawg.io/media/screenshots/473/473819dabfd5263b91a0cb67c0203939.jpg",
+      "https://media.rawg.io/media/screenshots/3bb/3bb7843edf4747485b91d01b2824fd12.jpg",
+      "https://media.rawg.io/media/screenshots/1aa/1aa7cf3bdfd1541844b16ef4b5a58c08.jpg",
+      "https://media.rawg.io/media/screenshots/cc2/cc293620b5997c98a01aa2624d7f49f2.jpg",
+      "https://media.rawg.io/media/screenshots/3d5/3d5a566c1b597742eea4f44280508b0d.jpg"
+    ],
+    "desc": "water truck simulator",
     "source": "rawg_auto"
   }
 ]
