@@ -97,7 +97,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 101,
+    "popularity": 102,
     "rating": "mature",
     "cover": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
     "screenshots": [
@@ -1528,40 +1528,38 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020263",
-    "name": "The Witcher 3: Wild Hunt — Remastered",
+    "id": "rawg_1018059",
+    "name": "Rayman Legends Retold",
     "type": "release",
     "genres": [
-      "动作冒险",
-      "RPG"
+      "动作冒险"
     ],
     "platforms": [
-      "PC"
+      "PC",
+      "PS5",
+      "Xbox"
     ],
     "releases": [
       {
         "region": "GLOBAL",
-        "date": "2026-09-29"
+        "date": "2026-12-03"
       },
       {
         "region": "CN",
-        "date": "2026-09-29"
+        "date": "2026-12-03"
       }
     ],
     "expectScore": null,
     "scoreSource": "暂无",
     "popularity": 3,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/c96/c96b7a02de70837940f4632d1bef4565.jpg",
+    "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f2/3f2e939c784b0789f75d58452fe3be66.jpg",
-      "https://media.rawg.io/media/screenshots/1c2/1c29d8639089cd37247d7cb4d6ebf258.jpg",
-      "https://media.rawg.io/media/screenshots/3ec/3eccaadf2b7f126bf387c338db9a4208.jpg",
-      "https://media.rawg.io/media/screenshots/631/63138ac5a598f7dc92ee1e1d629c3eaf.jpg",
-      "https://media.rawg.io/media/screenshots/30f/30f3cc6939ea4dc81c57be21b1afab45.jpg",
-      "https://media.rawg.io/media/screenshots/34f/34fe63be382221e685e0e084c66fc95e.jpg"
+      "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
+      "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
+      "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
     ],
-    "desc": "the witcher 3 wild hunt remastered",
+    "desc": "rayman legends retold",
     "source": "rawg_auto"
   },
   {
@@ -1602,38 +1600,40 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018059",
-    "name": "Rayman Legends Retold",
+    "id": "rawg_1020263",
+    "name": "The Witcher 3: Wild Hunt — Remastered",
     "type": "release",
     "genres": [
-      "动作冒险"
+      "动作冒险",
+      "RPG"
     ],
     "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
+      "PC"
     ],
     "releases": [
       {
         "region": "GLOBAL",
-        "date": "2026-12-03"
+        "date": "2026-09-29"
       },
       {
         "region": "CN",
-        "date": "2026-12-03"
+        "date": "2026-09-29"
       }
     ],
     "expectScore": null,
     "scoreSource": "暂无",
     "popularity": 3,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
+    "cover": "https://media.rawg.io/media/screenshots/c96/c96b7a02de70837940f4632d1bef4565.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
-      "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
-      "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
+      "https://media.rawg.io/media/screenshots/3f2/3f2e939c784b0789f75d58452fe3be66.jpg",
+      "https://media.rawg.io/media/screenshots/1c2/1c29d8639089cd37247d7cb4d6ebf258.jpg",
+      "https://media.rawg.io/media/screenshots/3ec/3eccaadf2b7f126bf387c338db9a4208.jpg",
+      "https://media.rawg.io/media/screenshots/631/63138ac5a598f7dc92ee1e1d629c3eaf.jpg",
+      "https://media.rawg.io/media/screenshots/30f/30f3cc6939ea4dc81c57be21b1afab45.jpg",
+      "https://media.rawg.io/media/screenshots/34f/34fe63be382221e685e0e084c66fc95e.jpg"
     ],
-    "desc": "rayman legends retold",
+    "desc": "the witcher 3 wild hunt remastered",
     "source": "rawg_auto"
   },
   {
@@ -3256,46 +3256,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018270",
-    "name": "Solarpunk",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险",
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox",
-      "Switch"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/db7/db73b899db9417aad265b3178e78ace1.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f1/3f1ffd14ebb0fe18ffdca16c497d033f.jpg",
-      "https://media.rawg.io/media/screenshots/c79/c7964334f6d7bba6419eb498ee212da3.jpg",
-      "https://media.rawg.io/media/screenshots/6b8/6b8e432070758207bf6e8f43491c8551.jpg",
-      "https://media.rawg.io/media/screenshots/63f/63f93da109aa162f1c4ad234bf725d2e.jpg",
-      "https://media.rawg.io/media/screenshots/db7/db73b899db9417aad265b3178e78ace1.jpg"
-    ],
-    "desc": "solarpunk",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018060",
     "name": "Clutch (2027)",
     "type": "release",
@@ -4815,43 +4775,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018135",
-    "name": "Insomnia: Chapter One",
-    "type": "release",
-    "genres": [
-      "动作冒险",
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/5f1/5f1e699ed57b28e5bd5ca115919ab905.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/1a5/1a50fe180bcb6ebf7e96a6bdc39a4553.jpg",
-      "https://media.rawg.io/media/screenshots/4b2/4b26e4b2c9b86e2b4a37c18b65126244.jpg",
-      "https://media.rawg.io/media/screenshots/e8c/e8c080dd9b5bbf80c328ab99eb07637a.jpg",
-      "https://media.rawg.io/media/screenshots/4bb/4bbe7bb3ac45c9cc54f39268352ce941.jpg",
-      "https://media.rawg.io/media/screenshots/6dd/6dd494d4b9826a4d313c3d340846c830.jpg",
-      "https://media.rawg.io/media/screenshots/356/356e80ba1e460f3aa51d66b696754050.jpg"
-    ],
-    "desc": "insomnia chapter one",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018441",
     "name": "EA SPORTS College Football 27",
     "type": "release",
@@ -4919,43 +4842,6 @@
       "https://media.rawg.io/media/screenshots/9e2/9e274de741b48bed75ea46021d14e90f.jpg"
     ],
     "desc": "dimhaven the lost source",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018136",
-    "name": "Voidling Bound",
-    "type": "release",
-    "genres": [
-      "FPS/射击",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/4e4/4e4ae84cce9b7e6f950c8fb29269a1cd.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/03b/03b966886f8e8bae610677e8e9d76806.jpg",
-      "https://media.rawg.io/media/screenshots/8d1/8d15bea726973065d8a5e938c3934346.jpg",
-      "https://media.rawg.io/media/screenshots/ded/deded1b772e023d534d8dc30f8891586.jpg",
-      "https://media.rawg.io/media/screenshots/b98/b986a3ef33c634a1c52046c59ef8f675.jpg",
-      "https://media.rawg.io/media/screenshots/dce/dce5c2a7f56670db48757e9575690ff9.jpg",
-      "https://media.rawg.io/media/screenshots/4e4/4e4ae84cce9b7e6f950c8fb29269a1cd.jpg"
-    ],
-    "desc": "voidling bound",
     "source": "rawg_auto"
   },
   {
@@ -5167,35 +5053,6 @@
       "https://media.rawg.io/media/screenshots/03b/03b44a6d72afeb61f3d386bff4dbcb60.jpg"
     ],
     "desc": "beastro 2026",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018446",
-    "name": "Arms of God",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "",
-    "screenshots": [],
-    "desc": "arms of god",
     "source": "rawg_auto"
   },
   {
@@ -6062,6 +5919,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021109",
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "type": "release",
+    "genres": [
+      "策略"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "",
+    "screenshots": [],
+    "desc": "warhammer 40000 dawn of war iv",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019474",
     "name": "Cleaning Up The Puzzle Gallery",
     "type": "release",
@@ -6241,37 +6127,6 @@
       "https://media.rawg.io/media/screenshots/ba6/ba69a0994d42aac359659249b51dbb7d.jpg"
     ],
     "desc": "lost host",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019762",
-    "name": "Tellyport",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/fcb/fcbe8abd4320c7eb381f270844faad46.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/fcb/fcbe8abd4320c7eb381f270844faad46.jpg"
-    ],
-    "desc": "tellyport",
     "source": "rawg_auto"
   },
   {
@@ -6950,8 +6805,8 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018201",
-    "name": "Duppy Detective Tashia",
+    "id": "rawg_1019845",
+    "name": "Being a DIK - Season 3",
     "type": "release",
     "genres": [
       "动作冒险"
@@ -6962,27 +6817,27 @@
     "releases": [
       {
         "region": "GLOBAL",
-        "date": "2026-06-08"
+        "date": "2026-08-31"
       },
       {
         "region": "CN",
-        "date": "2026-06-08"
+        "date": "2026-08-31"
       }
     ],
     "expectScore": null,
     "scoreSource": "暂无",
     "popularity": 0,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/4a4/4a46c81fbe1a72a0ed4defbfd8a050d0.jpg",
+    "cover": "https://media.rawg.io/media/screenshots/c90/c905f548b47f8a1c48e898f17ed4a754.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/d32/d32077092bd6f70f3929fcbe81876aee.jpg",
-      "https://media.rawg.io/media/screenshots/5ed/5ed0fb7ffe5bd128fa5a870434f1177f.jpg",
-      "https://media.rawg.io/media/screenshots/b9d/b9df07c9d414bcdbd5994e0171ef1639.jpg",
-      "https://media.rawg.io/media/screenshots/700/7002228abfba6c1f2d0a078c9a95ac9c.jpg",
-      "https://media.rawg.io/media/screenshots/c23/c23fd383b9bbff71dedf4b6057aabfed.jpg",
-      "https://media.rawg.io/media/screenshots/4a4/4a46c81fbe1a72a0ed4defbfd8a050d0.jpg"
+      "https://media.rawg.io/media/screenshots/e22/e22fedb9e272d888df40aa2fc696b0e2.jpg",
+      "https://media.rawg.io/media/screenshots/b57/b57b7730c9eaefb13e4d1637bd1103ea.jpg",
+      "https://media.rawg.io/media/screenshots/eb0/eb0cd8fe4d8747fdf303425e28d8ed8f.jpg",
+      "https://media.rawg.io/media/screenshots/70f/70fcd7633ce0e5eb623620fd525ddb6d.jpg",
+      "https://media.rawg.io/media/screenshots/719/719304925a76404ba5b8a80e6c6c15b2.jpg",
+      "https://media.rawg.io/media/screenshots/99d/99d3bf09eb287aba2b3f7e890159df64.jpg"
     ],
-    "desc": "duppy detective tashia",
+    "desc": "being a dik season 3",
     "source": "rawg_auto"
   },
   {
@@ -9201,35 +9056,6 @@
       "https://media.rawg.io/media/screenshots/b51/b5129462774eba72ffe05f55d90783fa.jpg"
     ],
     "desc": "as long as she forgot",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1021109",
-    "name": "Warhammer 40,000: Dawn of War IV",
-    "type": "release",
-    "genres": [
-      "策略"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "",
-    "screenshots": [],
-    "desc": "warhammer 40000 dawn of war iv",
     "source": "rawg_auto"
   },
   {
@@ -11727,42 +11553,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1019845",
-    "name": "Being a DIK - Season 3",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-08-31"
-      },
-      {
-        "region": "CN",
-        "date": "2026-08-31"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/c90/c905f548b47f8a1c48e898f17ed4a754.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/e22/e22fedb9e272d888df40aa2fc696b0e2.jpg",
-      "https://media.rawg.io/media/screenshots/b57/b57b7730c9eaefb13e4d1637bd1103ea.jpg",
-      "https://media.rawg.io/media/screenshots/eb0/eb0cd8fe4d8747fdf303425e28d8ed8f.jpg",
-      "https://media.rawg.io/media/screenshots/70f/70fcd7633ce0e5eb623620fd525ddb6d.jpg",
-      "https://media.rawg.io/media/screenshots/719/719304925a76404ba5b8a80e6c6c15b2.jpg",
-      "https://media.rawg.io/media/screenshots/99d/99d3bf09eb287aba2b3f7e890159df64.jpg"
-    ],
-    "desc": "being a dik season 3",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020237",
     "name": "THE DEEPEST CASTLE",
     "type": "release",
@@ -14191,6 +13981,224 @@
       "https://media.rawg.io/media/screenshots/3d5/3d5a566c1b597742eea4f44280508b0d.jpg"
     ],
     "desc": "water truck simulator",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019055",
+    "name": "Bootloop",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-22"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-22"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/2aa/2aadda3bc1db2a28e4661e0c3e68a451.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/613/613f8d65d753946177391eafee3d85f5.jpg",
+      "https://media.rawg.io/media/screenshots/98f/98ffc6754426bbac497aa3bf4b3a508a.jpg",
+      "https://media.rawg.io/media/screenshots/c98/c981fcf43860d576186683a020ebc39b.jpg",
+      "https://media.rawg.io/media/screenshots/135/135bce7fe4644a6bf644fa0b4b1c819e.jpg",
+      "https://media.rawg.io/media/screenshots/2aa/2aadda3bc1db2a28e4661e0c3e68a451.jpg"
+    ],
+    "desc": "bootloop",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018976",
+    "name": "Re:Bloom 花精霊のぽかぽか温泉郷",
+    "type": "release",
+    "genres": [
+      "MMO"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-09"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-09"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/838/8381075a378d435673f77dc05106acf8.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/c5e/c5e6186e97482ec6f7b440618ee59c5e.jpg",
+      "https://media.rawg.io/media/screenshots/d19/d19acf1ce4d08bd32ff494047fe41f43.jpg",
+      "https://media.rawg.io/media/screenshots/41a/41a676135471aba80112f22d38a43c65.jpg",
+      "https://media.rawg.io/media/screenshots/1f6/1f67b1e86b911ae651b15f96eb685771.jpg",
+      "https://media.rawg.io/media/screenshots/838/8381075a378d435673f77dc05106acf8.jpg"
+    ],
+    "desc": "rebloom hua jing ling nopokapokawen quan xiang",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018981",
+    "name": "Ten Days Nightmare",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险",
+      "模拟经营"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-10"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-10"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/455/45509043b028b290e2a96c2bb6f6f173.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/e76/e76ad8f9a4a32e868678f1eef65258da.jpg",
+      "https://media.rawg.io/media/screenshots/dbf/dbff18562d4c164c95efda05337783bf.jpg",
+      "https://media.rawg.io/media/screenshots/0e3/0e3fb8691df5aea1f83a1c4d73efb788.jpg",
+      "https://media.rawg.io/media/screenshots/dcb/dcb966e2bd5b60496a874ba6cf6d30d8.jpg",
+      "https://media.rawg.io/media/screenshots/455/45509043b028b290e2a96c2bb6f6f173.jpg"
+    ],
+    "desc": "ten days nightmare",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019022",
+    "name": "SLOP FIGHTER",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "策略",
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-16"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-16"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/761/7615641d63531e1a6204b051f5222e09.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/5f2/5f2920e9e198ee7fe7ff0280e80dbbcc.jpg",
+      "https://media.rawg.io/media/screenshots/7c8/7c82b2ac7c20047025f29a7d3cb817fd.jpg",
+      "https://media.rawg.io/media/screenshots/035/03575b2fa628c9a3acddbe3a21c3a456.jpg",
+      "https://media.rawg.io/media/screenshots/a86/a8607325a3a295853f18246701a161a9.jpg",
+      "https://media.rawg.io/media/screenshots/761/7615641d63531e1a6204b051f5222e09.jpg"
+    ],
+    "desc": "slop fighter",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019017",
+    "name": "Obscuris",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-15"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-15"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/b87/b8741853e285caeb468193159c03beda.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4b9/4b9dec9258f0abb326c870aad0a37137.jpg",
+      "https://media.rawg.io/media/screenshots/329/329c1be10363fb6dd5dd7c5add489ae6.jpg",
+      "https://media.rawg.io/media/screenshots/70b/70b83287505023f70c967ede4f8b4396.jpg",
+      "https://media.rawg.io/media/screenshots/b4c/b4cf85ddd63e696231fe3310bd70b64b.jpg",
+      "https://media.rawg.io/media/screenshots/9b9/9b9c6b61361aaed7d2bbcc55eeeabb0c.jpg",
+      "https://media.rawg.io/media/screenshots/362/362845ac8aea566cbca823f36595d0a1.jpg"
+    ],
+    "desc": "obscuris",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019061",
+    "name": "Levitar 3D",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-22"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-22"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/aaf/aaf410c53705c9c5efa49654135904f5.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/8e3/8e3767ea60abbc981020336094785577.jpg",
+      "https://media.rawg.io/media/screenshots/d6f/d6f2cbaaa9d1969e2602e8ce5713c6fb.jpg",
+      "https://media.rawg.io/media/screenshots/2e1/2e11263b37b0feba42484933f6d828fe.jpg",
+      "https://media.rawg.io/media/screenshots/4dc/4dc2101006c1d497d5683c2a7a098c9c.jpg",
+      "https://media.rawg.io/media/screenshots/aaf/aaf410c53705c9c5efa49654135904f5.jpg"
+    ],
+    "desc": "levitar 3d",
     "source": "rawg_auto"
   }
 ]
