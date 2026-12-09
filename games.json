@@ -97,7 +97,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 102,
+    "popularity": 103,
     "rating": "mature",
     "cover": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
     "screenshots": [
@@ -758,7 +758,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 8,
+    "popularity": 9,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/games/a93/a9304d97c8f264da59566a0f5e0a2181.jpeg",
     "screenshots": [
@@ -882,6 +882,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019942",
+    "name": "The Legend of Zelda: Ocarina of Time",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "Switch"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-05"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-05"
+      }
+    ],
+    "expectScore": 5,
+    "scoreSource": "RAWG用户",
+    "popularity": 6,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/c3b/c3bc70310175785b0c9d7bfc93624d5f.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/a1c/a1c94b5dd81f1b6ebcf13317da0b8a57.jpg",
+      "https://media.rawg.io/media/screenshots/e53/e53ceae8190844dab138f12bd29aa46a.jpg",
+      "https://media.rawg.io/media/screenshots/7cb/7cba5f82d7bee4cda9a6040863de9ce9.jpg",
+      "https://media.rawg.io/media/screenshots/a52/a5297263296a65ee3ffe8eaacbf71f29.jpg",
+      "https://media.rawg.io/media/screenshots/022/0223878db36b78e1eaefaa1010eb44b5.jpg",
+      "https://media.rawg.io/media/screenshots/686/686f7cb27797a2601e2e7062c6d8e280.jpg"
+    ],
+    "desc": "the legend of zelda ocarina of time 2",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1013132",
     "name": "Halo Campaign Evolved",
     "type": "release",
@@ -918,42 +954,6 @@
       "https://media.rawg.io/media/screenshots/501/5014da12dae913611e69a1d7011a9ec8.jpeg"
     ],
     "desc": "halo campaign evolved",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019942",
-    "name": "The Legend of Zelda: Ocarina of Time",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "Switch"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-05"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-05"
-      }
-    ],
-    "expectScore": 5,
-    "scoreSource": "RAWG用户",
-    "popularity": 6,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/c3b/c3bc70310175785b0c9d7bfc93624d5f.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/a1c/a1c94b5dd81f1b6ebcf13317da0b8a57.jpg",
-      "https://media.rawg.io/media/screenshots/e53/e53ceae8190844dab138f12bd29aa46a.jpg",
-      "https://media.rawg.io/media/screenshots/7cb/7cba5f82d7bee4cda9a6040863de9ce9.jpg",
-      "https://media.rawg.io/media/screenshots/a52/a5297263296a65ee3ffe8eaacbf71f29.jpg",
-      "https://media.rawg.io/media/screenshots/022/0223878db36b78e1eaefaa1010eb44b5.jpg",
-      "https://media.rawg.io/media/screenshots/686/686f7cb27797a2601e2e7062c6d8e280.jpg"
-    ],
-    "desc": "the legend of zelda ocarina of time 2",
     "source": "rawg_auto"
   },
   {
@@ -3017,6 +3017,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019801",
+    "name": "Orbitals",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "Switch"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/09d/09dfdbcbdfed3984825cc9a7a55265c0.jpg",
+    "screenshots": [],
+    "desc": "orbitals 3",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019941",
     "name": "Metroid Ravenous",
     "type": "release",
@@ -3114,35 +3143,6 @@
       "https://media.rawg.io/media/screenshots/83c/83ca2a4e4e94eecad38064f34304af49.jpg"
     ],
     "desc": "crimson desert charting the unknown",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019801",
-    "name": "Orbitals",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "Switch"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/09d/09dfdbcbdfed3984825cc9a7a55265c0.jpg",
-    "screenshots": [],
-    "desc": "orbitals 3",
     "source": "rawg_auto"
   },
   {
@@ -4367,6 +4367,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021109",
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "type": "release",
+    "genres": [
+      "策略"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "",
+    "screenshots": [],
+    "desc": "warhammer 40000 dawn of war iv",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019804",
     "name": "Apocalypter",
     "type": "release",
@@ -4923,35 +4952,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1021109",
-    "name": "Warhammer 40,000: Dawn of War IV",
-    "type": "release",
-    "genres": [
-      "策略"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "",
-    "screenshots": [],
-    "desc": "warhammer 40000 dawn of war iv",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019740",
     "name": "Painkiller RTX",
     "type": "release",
@@ -5022,6 +5022,42 @@
       "https://media.rawg.io/media/screenshots/50c/50cd62a3c27107ee0081f8ef4bc36423.jpg"
     ],
     "desc": "finding ruby hidden object adventure",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020620",
+    "name": "Wall World Strategy",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-10"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-10"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/7ce/7cec93f4886cf961dc39bb30ce535811.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/579/579eeb844ce24f9c68bda4c7a32f5f0a.jpg",
+      "https://media.rawg.io/media/screenshots/e34/e34770c4f820616e8abb9bac92e22d7b.jpg",
+      "https://media.rawg.io/media/screenshots/a67/a67c8606e62edff2f652ff4c5cb99650.jpg",
+      "https://media.rawg.io/media/screenshots/b13/b1343fa6678ece66e808f8ebf6ffe9c8.jpg",
+      "https://media.rawg.io/media/screenshots/5a2/5a284166595ce4095d58c8f5363a9e5a.jpg",
+      "https://media.rawg.io/media/screenshots/4ed/4ed05b93de924153a74297412e669b3d.jpg"
+    ],
+    "desc": "wall world strategy",
     "source": "rawg_auto"
   },
   {
@@ -5959,42 +5995,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020620",
-    "name": "Wall World Strategy",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-10"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-10"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/7ce/7cec93f4886cf961dc39bb30ce535811.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/579/579eeb844ce24f9c68bda4c7a32f5f0a.jpg",
-      "https://media.rawg.io/media/screenshots/e34/e34770c4f820616e8abb9bac92e22d7b.jpg",
-      "https://media.rawg.io/media/screenshots/a67/a67c8606e62edff2f652ff4c5cb99650.jpg",
-      "https://media.rawg.io/media/screenshots/b13/b1343fa6678ece66e808f8ebf6ffe9c8.jpg",
-      "https://media.rawg.io/media/screenshots/5a2/5a284166595ce4095d58c8f5363a9e5a.jpg",
-      "https://media.rawg.io/media/screenshots/4ed/4ed05b93de924153a74297412e669b3d.jpg"
-    ],
-    "desc": "wall world strategy",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020867",
     "name": "Lost Host",
     "type": "release",
@@ -6532,6 +6532,42 @@
       "https://media.rawg.io/media/screenshots/434/434dd849a52933c5ad44b4e6b89e51af.jpg"
     ],
     "desc": "retrospace 2026",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020320",
+    "name": "Echo Weaver",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-07"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-07"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/7a9/7a985b642022cee59468053ec5404ddb.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b88/b88eb8cc267d6e677af6b1cb9e9fa923.jpg",
+      "https://media.rawg.io/media/screenshots/88b/88ba3955037cf239332dfa33592ba72d.jpg",
+      "https://media.rawg.io/media/screenshots/166/1667eb4558bae81df860bec25dc6bc94.jpg",
+      "https://media.rawg.io/media/screenshots/fa8/fa8d6019602d781c69f88195c5639648.jpg",
+      "https://media.rawg.io/media/screenshots/815/815b1651182e159d52a43b3de3eb6910.jpg",
+      "https://media.rawg.io/media/screenshots/eef/eef18e85606639831ab17352c5d0c864.jpg"
+    ],
+    "desc": "echo weaver",
     "source": "rawg_auto"
   },
   {
@@ -8535,42 +8571,6 @@
       "https://media.rawg.io/media/screenshots/c70/c70808c49f59f0ca08168687c9aed626.jpg"
     ],
     "desc": "parkside decayed soul manipulation",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019871",
-    "name": "Beach Defense: Zombie Invasion",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-11"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-11"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/485/4850fe6c0b61f2884afb471a67a4c189.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/fd2/fd206008733c9718770c8ebcdf76c490.jpg",
-      "https://media.rawg.io/media/screenshots/f92/f927ccf5a9c8e5f832a2561bac5dc8fd.jpg",
-      "https://media.rawg.io/media/screenshots/fa4/fa42d641a396531b2758784f4eff64d2.jpg",
-      "https://media.rawg.io/media/screenshots/648/648308c682963434f20da3f16d0d9a72.jpg",
-      "https://media.rawg.io/media/screenshots/8d8/8d8b85367024c736c2bbd19b9f02b07f.jpg",
-      "https://media.rawg.io/media/screenshots/485/4850fe6c0b61f2884afb471a67a4c189.jpg"
-    ],
-    "desc": "beach defense zombie invasion",
     "source": "rawg_auto"
   },
   {
@@ -10819,42 +10819,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020320",
-    "name": "Echo Weaver",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-07"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-07"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/7a9/7a985b642022cee59468053ec5404ddb.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b88/b88eb8cc267d6e677af6b1cb9e9fa923.jpg",
-      "https://media.rawg.io/media/screenshots/88b/88ba3955037cf239332dfa33592ba72d.jpg",
-      "https://media.rawg.io/media/screenshots/166/1667eb4558bae81df860bec25dc6bc94.jpg",
-      "https://media.rawg.io/media/screenshots/fa8/fa8d6019602d781c69f88195c5639648.jpg",
-      "https://media.rawg.io/media/screenshots/815/815b1651182e159d52a43b3de3eb6910.jpg",
-      "https://media.rawg.io/media/screenshots/eef/eef18e85606639831ab17352c5d0c864.jpg"
-    ],
-    "desc": "echo weaver",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020671",
     "name": "Ultima VII: The Complete Edition",
     "type": "release",
@@ -11313,42 +11277,6 @@
       "https://media.rawg.io/media/screenshots/489/489dd91de1e181883612ce53e6194bdf.jpg"
     ],
     "desc": "the deepest castle",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020238",
-    "name": "The Dreams in the Peacock House",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-11"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-11"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/247/247d299a6900f82b67525e83d8e4fc31.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/bc7/bc79c15a893bcca608b6822ed0aeeddb.jpg",
-      "https://media.rawg.io/media/screenshots/e49/e49ebf018261c7664eab1c18c680925b.jpg",
-      "https://media.rawg.io/media/screenshots/669/66949f7721b3e9f42ac75270cdae0d4d.jpg",
-      "https://media.rawg.io/media/screenshots/cc0/cc01df4f4b722126093603d77808b1d7.jpg",
-      "https://media.rawg.io/media/screenshots/1a9/1a9ba09a155b959100286d6c738b633e.jpg",
-      "https://media.rawg.io/media/screenshots/247/247d299a6900f82b67525e83d8e4fc31.jpg"
-    ],
-    "desc": "the dreams in the peacock house",
     "source": "rawg_auto"
   },
   {
@@ -13276,7 +13204,7 @@
   },
   {
     "id": "rawg_1019697",
-    "name": "烽烟四起",
+    "name": "烽烟四���",
     "type": "release",
     "genres": [
       "动作冒险",
@@ -14220,6 +14148,81 @@
       "https://media.rawg.io/media/screenshots/bab/bab12f0302fa389e0544913619e1ef99.jpg"
     ],
     "desc": "built the end",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019039",
+    "name": "Chiggas - Survival of the Mitiest",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-19"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-19"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/796/796f22d689ca9d9b0243ec44af81f315.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/869/869adb826496b6a498e97d527a7432f5.jpg",
+      "https://media.rawg.io/media/screenshots/567/5673d73c44d03c377a714f53e062da22.jpg",
+      "https://media.rawg.io/media/screenshots/ca5/ca53d6d2befc814d3f9bfa41a44ab523.jpg",
+      "https://media.rawg.io/media/screenshots/57f/57f34bde5c56ba4122431db7654b82cd.jpg",
+      "https://media.rawg.io/media/screenshots/038/03866df003a76ebe7887471be81e2dc0.jpg",
+      "https://media.rawg.io/media/screenshots/796/796f22d689ca9d9b0243ec44af81f315.jpg"
+    ],
+    "desc": "chiggas survival of the mitiest",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019066",
+    "name": "Iron Bird",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-22"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-22"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/e8a/e8a92f410f582f996a9f2cf517223baa.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/64b/64b8460a3c911a4ef5463411d387e8df.jpg",
+      "https://media.rawg.io/media/screenshots/7f1/7f1dff46f9f1ecdaf77fac7e2a44b996.jpg",
+      "https://media.rawg.io/media/screenshots/92e/92e819a998462fc54d1cfcc6467c3605.jpg",
+      "https://media.rawg.io/media/screenshots/868/868e393ecff3bcb472885ca662094199.jpg",
+      "https://media.rawg.io/media/screenshots/c70/c709560ffd7393b19ab3949a2bff884f.jpg",
+      "https://media.rawg.io/media/screenshots/1b9/1b912eba5d56fc3c82f4155fc44817bc.jpg"
+    ],
+    "desc": "iron bird",
     "source": "rawg_auto"
   }
 ]
