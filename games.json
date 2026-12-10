@@ -2777,42 +2777,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1016322",
-    "name": "Tenebris Somnia",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-15"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-15"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/97b/97b849dfc43f7634e65c0fccbf6c737d.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/0aa/0aa49a73f67f068f990ca5d91ed0e62a.jpg",
-      "https://media.rawg.io/media/screenshots/ee9/ee9fc9e668ea0d4786e015d7f0ac3308.jpg",
-      "https://media.rawg.io/media/screenshots/d2e/d2e5b8fffb231d70544ea801426bf0b8.jpg",
-      "https://media.rawg.io/media/screenshots/376/376bd24ec49c9183a3162d12a9b1799a.jpg",
-      "https://media.rawg.io/media/screenshots/8ac/8acaeeb74e7917f3768aade70cb53ebd.jpg",
-      "https://media.rawg.io/media/screenshots/bc9/bc928aa4735701e94ff304375041a912.jpg"
-    ],
-    "desc": "tenebris somnia demo",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018094",
     "name": "Stranger Than Heaven",
     "type": "release",
@@ -2904,6 +2868,42 @@
       "https://media.rawg.io/media/screenshots/c24/c24f539555f76838958d0413f24bc2be.jpg"
     ],
     "desc": "remothered red nuns legacy",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1016322",
+    "name": "Tenebris Somnia",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-15"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-15"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/97b/97b849dfc43f7634e65c0fccbf6c737d.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/0aa/0aa49a73f67f068f990ca5d91ed0e62a.jpg",
+      "https://media.rawg.io/media/screenshots/ee9/ee9fc9e668ea0d4786e015d7f0ac3308.jpg",
+      "https://media.rawg.io/media/screenshots/d2e/d2e5b8fffb231d70544ea801426bf0b8.jpg",
+      "https://media.rawg.io/media/screenshots/376/376bd24ec49c9183a3162d12a9b1799a.jpg",
+      "https://media.rawg.io/media/screenshots/8ac/8acaeeb74e7917f3768aade70cb53ebd.jpg",
+      "https://media.rawg.io/media/screenshots/bc9/bc928aa4735701e94ff304375041a912.jpg"
+    ],
+    "desc": "tenebris somnia demo",
     "source": "rawg_auto"
   },
   {
@@ -3695,6 +3695,45 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1018409",
+    "name": "Guns of Eschaton",
+    "type": "release",
+    "genres": [
+      "FPS/射击",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-08"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-08"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/590/590808e718b0fde4f2c1f5a2b6edc94f.jpg",
+      "https://media.rawg.io/media/screenshots/76e/76e626d87a8ec01e1d0f33a041568add.jpg",
+      "https://media.rawg.io/media/screenshots/8e1/8e1d7aca02d5e626dde8f6946d8e4a04.jpg",
+      "https://media.rawg.io/media/screenshots/a38/a38206fb1f7f802cef0ad743204d1185.jpg",
+      "https://media.rawg.io/media/screenshots/dad/dadf3c4eb48f31cb3aa30136ae605083.jpg",
+      "https://media.rawg.io/media/screenshots/cb6/cb6b2d6507fe401313b9adf012f5febc.jpg"
+    ],
+    "desc": "guns of eschaton",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019331",
     "name": "Rubinite",
     "type": "release",
@@ -3875,45 +3914,6 @@
       "https://media.rawg.io/media/screenshots/ab8/ab88922d7f7ed691a0216a0605fd5fe1.jpg"
     ],
     "desc": "serious sam shatterverse",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018409",
-    "name": "Guns of Eschaton",
-    "type": "release",
-    "genres": [
-      "FPS/射击",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/b03/b03195ee349fdfe45e12a0352adb3162.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/590/590808e718b0fde4f2c1f5a2b6edc94f.jpg",
-      "https://media.rawg.io/media/screenshots/76e/76e626d87a8ec01e1d0f33a041568add.jpg",
-      "https://media.rawg.io/media/screenshots/8e1/8e1d7aca02d5e626dde8f6946d8e4a04.jpg",
-      "https://media.rawg.io/media/screenshots/a38/a38206fb1f7f802cef0ad743204d1185.jpg",
-      "https://media.rawg.io/media/screenshots/dad/dadf3c4eb48f31cb3aa30136ae605083.jpg",
-      "https://media.rawg.io/media/screenshots/cb6/cb6b2d6507fe401313b9adf012f5febc.jpg"
-    ],
-    "desc": "guns of eschaton",
     "source": "rawg_auto"
   },
   {
@@ -5061,43 +5061,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018172",
-    "name": "Beastro (2026)",
-    "type": "release",
-    "genres": [
-      "MMO",
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-12"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-12"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/03b/03b44a6d72afeb61f3d386bff4dbcb60.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/c17/c1753941b5d04c78fc5b879a271dcf88.jpg",
-      "https://media.rawg.io/media/screenshots/749/749fe4f782337ac0da271ea56c0cfed8.jpg",
-      "https://media.rawg.io/media/screenshots/286/28617cff6cfc5a8d4cbfcd9c819ba494.jpg",
-      "https://media.rawg.io/media/screenshots/c9e/c9e32880ae217b3752ff1be48f652694.jpg",
-      "https://media.rawg.io/media/screenshots/d34/d342cc7d3d52d901a2ea91593dda9d47.jpg",
-      "https://media.rawg.io/media/screenshots/03b/03b44a6d72afeb61f3d386bff4dbcb60.jpg"
-    ],
-    "desc": "beastro 2026",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_802450",
     "name": "COP BASTARD",
     "type": "release",
@@ -5132,6 +5095,45 @@
       "https://media.rawg.io/media/screenshots/251/2514ccd2ebad2c9ffab7a2ec0c26f34b.jpg"
     ],
     "desc": "cop bastard",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_964145",
+    "name": "Fate/Extra Record",
+    "type": "release",
+    "genres": [
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Switch"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2027-01-28"
+      },
+      {
+        "region": "CN",
+        "date": "2027-01-28"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/47f/47f31d81b54f801f61c350c82aea5bd4.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/55a/55ae2f956a6b73d750c9446b00c34b69.jpg",
+      "https://media.rawg.io/media/screenshots/c85/c8580ae37c9bd3a2263c9a1ef39c3538.jpg",
+      "https://media.rawg.io/media/screenshots/a5c/a5ce7ab8980d220e8b27648aa02ec1fc.jpg",
+      "https://media.rawg.io/media/screenshots/6a7/6a724397913881579e8d3855d2034f1d.jpg",
+      "https://media.rawg.io/media/screenshots/3f5/3f567b901c6b77eb7512acbefe9a9a89.jpg",
+      "https://media.rawg.io/media/screenshots/7e0/7e0b233d640ac19dad458c8fffa98f53.jpg"
+    ],
+    "desc": "fateextra record",
     "source": "rawg_auto"
   },
   {
@@ -6535,6 +6537,40 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020803",
+    "name": "MOLDRISE",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-20"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-20"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/fcd/fcd1c2baf78d92cfaaf359bd5307c05f.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/90e/90ea498903ef1080da160ed8d2099c98.jpg",
+      "https://media.rawg.io/media/screenshots/ab3/ab31b00ecad0e04591b1f86e01c0b31c.jpg",
+      "https://media.rawg.io/media/screenshots/a2b/a2b55209e66b6e767b4e399b6fc60134.jpg",
+      "https://media.rawg.io/media/screenshots/561/5619878fe4c627884f20fb9d15e6b589.jpg"
+    ],
+    "desc": "moldrise",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1020320",
     "name": "Echo Weaver",
     "type": "release",
@@ -6568,40 +6604,6 @@
       "https://media.rawg.io/media/screenshots/eef/eef18e85606639831ab17352c5d0c864.jpg"
     ],
     "desc": "echo weaver",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020803",
-    "name": "MOLDRISE",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-20"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-20"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/fcd/fcd1c2baf78d92cfaaf359bd5307c05f.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/90e/90ea498903ef1080da160ed8d2099c98.jpg",
-      "https://media.rawg.io/media/screenshots/ab3/ab31b00ecad0e04591b1f86e01c0b31c.jpg",
-      "https://media.rawg.io/media/screenshots/a2b/a2b55209e66b6e767b4e399b6fc60134.jpg",
-      "https://media.rawg.io/media/screenshots/561/5619878fe4c627884f20fb9d15e6b589.jpg"
-    ],
-    "desc": "moldrise",
     "source": "rawg_auto"
   },
   {
@@ -9960,42 +9962,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018388",
-    "name": "Teller's Duty",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-12"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-12"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/46e/46e0921190226de2fa11011c0120e815.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/846/84608b4c5fccb6df0a51544e3559a385.jpg",
-      "https://media.rawg.io/media/screenshots/dca/dca665154c7212bb3187c0b92d9a4956.jpg",
-      "https://media.rawg.io/media/screenshots/13f/13f6b18157982bf14c6a343e2be3f771.jpg",
-      "https://media.rawg.io/media/screenshots/016/0163e0d9cb96ed579204aeae76cb96a6.jpg",
-      "https://media.rawg.io/media/screenshots/6c2/6c20c1f42023641ed90faeea8c5fdbf2.jpg",
-      "https://media.rawg.io/media/screenshots/46e/46e0921190226de2fa11011c0120e815.jpg"
-    ],
-    "desc": "tellers duty",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019873",
     "name": "Dreamcards",
     "type": "release",
@@ -12181,6 +12147,78 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020678",
+    "name": "Thief: The Dark Project Remastered",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-02"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-02"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/5ff/5ffaaa8152315521faef0719e05b9b23.jpg",
+      "https://media.rawg.io/media/screenshots/d53/d5322a01d1aea14ffa5fccbdb1220cbd.jpg",
+      "https://media.rawg.io/media/screenshots/c0b/c0bcf42e5579712341ede5042ebbfac0.jpg",
+      "https://media.rawg.io/media/screenshots/c02/c027287a7b4fcf046ece35983de90d15.jpg",
+      "https://media.rawg.io/media/screenshots/5c2/5c22c51da5d4fd87a1a75f765a3a2360.jpg",
+      "https://media.rawg.io/media/screenshots/d10/d10c073666a2b39da795fef7b4ebe153.jpg"
+    ],
+    "desc": "thief the dark project remastered",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020259",
+    "name": "Penguin Colony",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-15"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-15"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/8eb/8ebf9110459339d6bded00aa37b73941.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/50e/50eaa7a9470e8d322e0882a699973b59.jpg",
+      "https://media.rawg.io/media/screenshots/6b1/6b193ddda896c0490b8eb33a1445acd2.jpg",
+      "https://media.rawg.io/media/screenshots/e44/e4452a31260c3072743dba4d5a5520f7.jpg",
+      "https://media.rawg.io/media/screenshots/705/705ad43a53b74ffda00253c433703bb2.jpg",
+      "https://media.rawg.io/media/screenshots/fd7/fd7744ce38c2c48b8c0e6b87caac2679.jpg",
+      "https://media.rawg.io/media/screenshots/447/4476ad2f654ccd8e21ab487bf078ba44.jpg"
+    ],
+    "desc": "penguin colony",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_825322",
     "name": "Unknown Carnivores Dinosaur Hunt Sequel",
     "type": "release",
@@ -12208,44 +12246,6 @@
     "cover": "",
     "screenshots": [],
     "desc": "unknown carnivores dinosaur hunt sequel",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018180",
-    "name": "Sakura Hime 6",
-    "type": "release",
-    "genres": [
-      "MMO",
-      "独立游戏",
-      "RPG"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-12"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-12"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 10,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/570/570eb00545ee986018e9380d74a238af.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/33a/33a06629aed2a642c7af4884a4c6cb80.jpg",
-      "https://media.rawg.io/media/screenshots/17f/17f8bedf15e72ac4325e5e136e0a8687.jpg",
-      "https://media.rawg.io/media/screenshots/34c/34c3efc03f0c4404e535f0f4d97d9d48.jpg",
-      "https://media.rawg.io/media/screenshots/f07/f07417bf786b68669c5a3ab2e690f25b.jpg",
-      "https://media.rawg.io/media/screenshots/801/801ce2ebbdf6b48bb4ffb00b5085ab4b.jpg",
-      "https://media.rawg.io/media/screenshots/9ae/9ae88fdd0d2de4875126b6827c03ea03.jpg"
-    ],
-    "desc": "sakura hime 6",
     "source": "rawg_auto"
   },
   {
@@ -13204,7 +13204,7 @@
   },
   {
     "id": "rawg_1019697",
-    "name": "烽烟四���",
+    "name": "烽烟四起",
     "type": "release",
     "genres": [
       "动作冒险",
@@ -13561,42 +13561,6 @@
       "https://media.rawg.io/media/screenshots/015/0158d951b258f5146018efac87a9aff4.jpg"
     ],
     "desc": "batman arkham bundle",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018994",
-    "name": "Just a stroll in the forest",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-12"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-12"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 10,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/1d5/1d5a50e4e6a0f174ddedbc4b94df4407.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/8af/8af904c4d8ed6dd2dc54f788560a1c3a.jpg",
-      "https://media.rawg.io/media/screenshots/46e/46e24b9ceed916c40f3a2a715e373187.jpg",
-      "https://media.rawg.io/media/screenshots/073/073fb2a41fb9ef0af952223c257443ae.jpg",
-      "https://media.rawg.io/media/screenshots/1bb/1bb002698c0108eb3365edb9c6712c80.jpg",
-      "https://media.rawg.io/media/screenshots/02a/02a7a2e34cef766acdbb96da4fc8067b.jpg",
-      "https://media.rawg.io/media/screenshots/1d5/1d5a50e4e6a0f174ddedbc4b94df4407.jpg"
-    ],
-    "desc": "just a stroll in the forest",
     "source": "rawg_auto"
   },
   {
@@ -14223,6 +14187,43 @@
       "https://media.rawg.io/media/screenshots/1b9/1b912eba5d56fc3c82f4155fc44817bc.jpg"
     ],
     "desc": "iron bird",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019069",
+    "name": "Hidden Raccoons in Asia",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-06-23"
+      },
+      {
+        "region": "CN",
+        "date": "2026-06-23"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 10,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/8fa/8fab208deff6a5ab90dd7c8a98a1de68.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/7d4/7d4b167cac6431ef8399b21cd28f2a8e.jpg",
+      "https://media.rawg.io/media/screenshots/3e6/3e69d31ae1ee940c9e881584153fc235.jpg",
+      "https://media.rawg.io/media/screenshots/041/04109b9bbed5e7429d5c3518184d7048.jpg",
+      "https://media.rawg.io/media/screenshots/8d3/8d32c0e6175373ad7ef8cec2ec4ccb40.jpg",
+      "https://media.rawg.io/media/screenshots/df9/df9c8eb8612fefc1c34521e5e1453039.jpg",
+      "https://media.rawg.io/media/screenshots/8f1/8f130c3fb3f8f5393f076067c8b5f83f.jpg"
+    ],
+    "desc": "hidden raccoons in asia",
     "source": "rawg_auto"
   }
 ]
