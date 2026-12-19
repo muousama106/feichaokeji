@@ -59,7 +59,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 106,
+    "popularity": 107,
     "rating": "mature",
     "cover": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
     "screenshots": [
@@ -791,7 +791,7 @@
         "date": "2026-10-12"
       }
     ],
-    "expectScore": 3,
+    "expectScore": 4,
     "scoreSource": "RAWG用户",
     "popularity": 7,
     "rating": "teen",
@@ -1525,6 +1525,43 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020263",
+    "name": "The Witcher 3: Wild Hunt — Remastered",
+    "type": "release",
+    "genres": [
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-29"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-29"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 3,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/c96/c96b7a02de70837940f4632d1bef4565.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3f2/3f2e939c784b0789f75d58452fe3be66.jpg",
+      "https://media.rawg.io/media/screenshots/1c2/1c29d8639089cd37247d7cb4d6ebf258.jpg",
+      "https://media.rawg.io/media/screenshots/3ec/3eccaadf2b7f126bf387c338db9a4208.jpg",
+      "https://media.rawg.io/media/screenshots/631/63138ac5a598f7dc92ee1e1d629c3eaf.jpg",
+      "https://media.rawg.io/media/screenshots/30f/30f3cc6939ea4dc81c57be21b1afab45.jpg",
+      "https://media.rawg.io/media/screenshots/34f/34fe63be382221e685e0e084c66fc95e.jpg"
+    ],
+    "desc": "the witcher 3 wild hunt remastered",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018088",
     "name": "1666: Amsterdam",
     "type": "release",
@@ -1631,43 +1668,6 @@
       "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
     ],
     "desc": "rayman legends retold",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020263",
-    "name": "The Witcher 3: Wild Hunt — Remastered",
-    "type": "release",
-    "genres": [
-      "动作冒险",
-      "RPG"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-29"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-29"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 3,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/c96/c96b7a02de70837940f4632d1bef4565.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f2/3f2e939c784b0789f75d58452fe3be66.jpg",
-      "https://media.rawg.io/media/screenshots/1c2/1c29d8639089cd37247d7cb4d6ebf258.jpg",
-      "https://media.rawg.io/media/screenshots/3ec/3eccaadf2b7f126bf387c338db9a4208.jpg",
-      "https://media.rawg.io/media/screenshots/631/63138ac5a598f7dc92ee1e1d629c3eaf.jpg",
-      "https://media.rawg.io/media/screenshots/30f/30f3cc6939ea4dc81c57be21b1afab45.jpg",
-      "https://media.rawg.io/media/screenshots/34f/34fe63be382221e685e0e084c66fc95e.jpg"
-    ],
-    "desc": "the witcher 3 wild hunt remastered",
     "source": "rawg_auto"
   },
   {
@@ -2321,42 +2321,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1016117",
-    "name": "Shift At Midnight",
-    "type": "release",
-    "genres": [
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-22"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-22"
-      }
-    ],
-    "expectScore": 4,
-    "scoreSource": "RAWG用户",
-    "popularity": 2,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/d99/d99726b01d5644e6a3100df393f84e11.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/682/682fb13b97acf66b66ca17e8a699fcb1.jpg",
-      "https://media.rawg.io/media/screenshots/871/871951e72a8326e82104c036c448518b.jpg",
-      "https://media.rawg.io/media/screenshots/55e/55e568fde12d8f2c3671879f48f6de8e.jpg",
-      "https://media.rawg.io/media/screenshots/561/5612df8adbf3113ec2b77129d4354880.jpg",
-      "https://media.rawg.io/media/screenshots/72e/72e72e238aee7e9104872d9176bb21ca.jpg",
-      "https://media.rawg.io/media/screenshots/9a8/9a84dd45933d16d262ad447c545948ce.jpg"
-    ],
-    "desc": "shift at midnight",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020061",
     "name": "EA SPORTS FC 27",
     "type": "release",
@@ -2392,6 +2356,42 @@
       "https://media.rawg.io/media/screenshots/d9b/d9b0ef34a249647310c5bc7577ce68e3.jpg"
     ],
     "desc": "ea sports fc 27",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1016117",
+    "name": "Shift At Midnight",
+    "type": "release",
+    "genres": [
+      "模拟经营"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-22"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-22"
+      }
+    ],
+    "expectScore": 4,
+    "scoreSource": "RAWG用户",
+    "popularity": 2,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/d99/d99726b01d5644e6a3100df393f84e11.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/682/682fb13b97acf66b66ca17e8a699fcb1.jpg",
+      "https://media.rawg.io/media/screenshots/871/871951e72a8326e82104c036c448518b.jpg",
+      "https://media.rawg.io/media/screenshots/55e/55e568fde12d8f2c3671879f48f6de8e.jpg",
+      "https://media.rawg.io/media/screenshots/561/5612df8adbf3113ec2b77129d4354880.jpg",
+      "https://media.rawg.io/media/screenshots/72e/72e72e238aee7e9104872d9176bb21ca.jpg",
+      "https://media.rawg.io/media/screenshots/9a8/9a84dd45933d16d262ad447c545948ce.jpg"
+    ],
+    "desc": "shift at midnight",
     "source": "rawg_auto"
   },
   {
@@ -2606,38 +2606,40 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018110",
-    "name": "Cronos: Lazarus",
+    "id": "rawg_1020655",
+    "name": "Ultima Underworld II",
     "type": "release",
     "genres": [
-      "动作冒险"
+      "动作冒险",
+      "RPG"
     ],
     "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
+      "PC"
     ],
     "releases": [
       {
         "region": "GLOBAL",
-        "date": "2026-12-03"
+        "date": "2026-11-05"
       },
       {
         "region": "CN",
-        "date": "2026-12-03"
+        "date": "2026-11-05"
       }
     ],
     "expectScore": null,
     "scoreSource": "暂无",
     "popularity": 1,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
+    "cover": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/298/29860f2aba9dbad985e04dd64f2cb855.jpg",
-      "https://media.rawg.io/media/screenshots/d44/d448d589f2c3e5fc109d5bc28446f750.jpg",
-      "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
+      "https://media.rawg.io/media/screenshots/cc8/cc8eec6ad0ed69b0f07f03e39504edde.jpg",
+      "https://media.rawg.io/media/screenshots/031/0311edf7dc3912ed0aec257bdc5e2845.jpg",
+      "https://media.rawg.io/media/screenshots/182/182ded848b9499df23b484d914d201eb.jpg",
+      "https://media.rawg.io/media/screenshots/5c8/5c82a3072ca48edcd54635cef087bea6.jpg",
+      "https://media.rawg.io/media/screenshots/7c0/7c0ee5b2d6065fba851698a721cd3062.jpg",
+      "https://media.rawg.io/media/screenshots/0fc/0fc1c84bf449006b1d8d775b3e85992e.jpg"
     ],
-    "desc": "cronos lazarus",
+    "desc": "ultima underworld ii",
     "source": "rawg_auto"
   },
   {
@@ -2696,6 +2698,41 @@
     "cover": "https://media.rawg.io/media/games/ad8/ad8dfc2976bdcff494d19b338bcc16a8.jpg",
     "screenshots": [],
     "desc": "the life and suffering of prince jerian",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018110",
+    "name": "Cronos: Lazarus",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/298/29860f2aba9dbad985e04dd64f2cb855.jpg",
+      "https://media.rawg.io/media/screenshots/d44/d448d589f2c3e5fc109d5bc28446f750.jpg",
+      "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
+    ],
+    "desc": "cronos lazarus",
     "source": "rawg_auto"
   },
   {
@@ -2802,43 +2839,6 @@
       "https://media.rawg.io/media/screenshots/6ac/6ac39bf2051348c208cb4c55523a53a5.jpg"
     ],
     "desc": "corsair cove",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020655",
-    "name": "Ultima Underworld II",
-    "type": "release",
-    "genres": [
-      "动作冒险",
-      "RPG"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-05"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-05"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/cc8/cc8eec6ad0ed69b0f07f03e39504edde.jpg",
-      "https://media.rawg.io/media/screenshots/031/0311edf7dc3912ed0aec257bdc5e2845.jpg",
-      "https://media.rawg.io/media/screenshots/182/182ded848b9499df23b484d914d201eb.jpg",
-      "https://media.rawg.io/media/screenshots/5c8/5c82a3072ca48edcd54635cef087bea6.jpg",
-      "https://media.rawg.io/media/screenshots/7c0/7c0ee5b2d6065fba851698a721cd3062.jpg",
-      "https://media.rawg.io/media/screenshots/0fc/0fc1c84bf449006b1d8d775b3e85992e.jpg"
-    ],
-    "desc": "ultima underworld ii",
     "source": "rawg_auto"
   },
   {
@@ -3112,42 +3112,6 @@
     "cover": "https://media.rawg.io/media/games/582/5821d65020c1ac624d985d20e966765f.jpg",
     "screenshots": [],
     "desc": "metroid ravenous",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018248",
-    "name": "Space Grunts: Chrono Shard",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-21"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-21"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/edc/edcb9e46a8987a123d64c89f93c9159d.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/32d/32d65008c77a6a68c58065bf40ed8d05.jpg",
-      "https://media.rawg.io/media/screenshots/c30/c3064044bb5fbbdafc9e710124d028d6.jpg",
-      "https://media.rawg.io/media/screenshots/8de/8dece54e076ec36db4d1dac493867e32.jpg",
-      "https://media.rawg.io/media/screenshots/4fd/4fdab9758e9bc14f384db4d2be77772b.jpg",
-      "https://media.rawg.io/media/screenshots/964/964c32f562d61c55ef20c6ec5092a38a.jpg",
-      "https://media.rawg.io/media/screenshots/e7b/e7bb409314321d2b50c5ad2fe0e62668.jpg"
-    ],
-    "desc": "space grunts chrono shard",
     "source": "rawg_auto"
   },
   {
@@ -3805,42 +3769,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020421",
-    "name": "Warhammer Survivors",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-09"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-09"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b2c/b2ccfc1e4826c729a27b2b4a46e0dead.jpg",
-      "https://media.rawg.io/media/screenshots/116/1169d241eafac786f2f19cb169f643dc.jpg",
-      "https://media.rawg.io/media/screenshots/8bd/8bddb07a3da5fc0e71b16eae6cde218c.jpg",
-      "https://media.rawg.io/media/screenshots/e71/e71cd3dbf1f21612a1e559de0379b6ac.jpg",
-      "https://media.rawg.io/media/screenshots/a4d/a4da970f3ee608e8dc12daa70663d535.jpg",
-      "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg"
-    ],
-    "desc": "warhammer survivors",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019799",
     "name": "Warhammer 40,000: Boltgun 2",
     "type": "release",
@@ -3897,6 +3825,42 @@
     "cover": "https://media.rawg.io/media/games/d7a/d7ae3632dfe49b0f980375a893d2fed6.jpg",
     "screenshots": [],
     "desc": "aliens fireteam elite 2",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020421",
+    "name": "Warhammer Survivors",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-09"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-09"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b2c/b2ccfc1e4826c729a27b2b4a46e0dead.jpg",
+      "https://media.rawg.io/media/screenshots/116/1169d241eafac786f2f19cb169f643dc.jpg",
+      "https://media.rawg.io/media/screenshots/8bd/8bddb07a3da5fc0e71b16eae6cde218c.jpg",
+      "https://media.rawg.io/media/screenshots/e71/e71cd3dbf1f21612a1e559de0379b6ac.jpg",
+      "https://media.rawg.io/media/screenshots/a4d/a4da970f3ee608e8dc12daa70663d535.jpg",
+      "https://media.rawg.io/media/screenshots/bb7/bb7fca4136eccec5e2e82b8a19849489.jpg"
+    ],
+    "desc": "warhammer survivors",
     "source": "rawg_auto"
   },
   {
@@ -5307,42 +5271,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020198",
-    "name": "Lumina Veil",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-21"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-21"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/685/68591ac95677eb13b9f83a91d1036340.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/599/5997c7fbfed4567506db0eebebf9f396.jpg",
-      "https://media.rawg.io/media/screenshots/e9d/e9db82f4eb6571ee0b2765403f2678c9.jpg",
-      "https://media.rawg.io/media/screenshots/306/3068f872a8a7390301d4b8c8060a1219.jpg",
-      "https://media.rawg.io/media/screenshots/7c9/7c9088db61c37dbe47ce75659ad59f7b.jpg",
-      "https://media.rawg.io/media/screenshots/1b3/1b38039d462f0bf273bd36eba08f0c43.jpg",
-      "https://media.rawg.io/media/screenshots/649/6497e8ffb836fc0be005b1163d2328ca.jpg"
-    ],
-    "desc": "lumina veil",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019869",
     "name": "Ghost Buster Village",
     "type": "release",
@@ -5668,42 +5596,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1018217",
-    "name": "Fogpiercer",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-16"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-16"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/e37/e375aee7cd9d3c04c49b84df4528e546.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/d05/d051167d6135dd17219b081db424a899.jpg",
-      "https://media.rawg.io/media/screenshots/771/7714da8d354874f233e41c4b5a310c0f.jpg",
-      "https://media.rawg.io/media/screenshots/5a4/5a46201c6a7d1f70d43aafb62a30b296.jpg",
-      "https://media.rawg.io/media/screenshots/c62/c62b08d13f97c2c6324981d7c3e802ca.jpg",
-      "https://media.rawg.io/media/screenshots/c2d/c2d1e623039f66e0ef661172636073ed.jpg",
-      "https://media.rawg.io/media/screenshots/fb5/fb56687c0f211e5a32d18df036952446.jpg"
-    ],
-    "desc": "fogpiercer",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020788",
     "name": "The Big Suck",
     "type": "release",
@@ -5768,6 +5660,75 @@
       "https://media.rawg.io/media/screenshots/fe1/fe1449a730aece82b46ac9d7d479c2d4.jpg"
     ],
     "desc": "am i nima",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018217",
+    "name": "Fogpiercer",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-16"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-16"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/e37/e375aee7cd9d3c04c49b84df4528e546.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d05/d051167d6135dd17219b081db424a899.jpg",
+      "https://media.rawg.io/media/screenshots/771/7714da8d354874f233e41c4b5a310c0f.jpg",
+      "https://media.rawg.io/media/screenshots/5a4/5a46201c6a7d1f70d43aafb62a30b296.jpg",
+      "https://media.rawg.io/media/screenshots/c62/c62b08d13f97c2c6324981d7c3e802ca.jpg",
+      "https://media.rawg.io/media/screenshots/c2d/c2d1e623039f66e0ef661172636073ed.jpg",
+      "https://media.rawg.io/media/screenshots/fb5/fb56687c0f211e5a32d18df036952446.jpg"
+    ],
+    "desc": "fogpiercer",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019798",
+    "name": "Silver Palace",
+    "type": "release",
+    "genres": [
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-14"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-14"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg"
+    ],
+    "desc": "silver palace",
     "source": "rawg_auto"
   },
   {
@@ -8208,6 +8169,44 @@
       "https://media.rawg.io/media/screenshots/e1b/e1b0d8a005b25225573c9f13d1fa9847.jpg"
     ],
     "desc": "iron nest heavy turret simulator demo",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021313",
+    "name": "Glyphwild",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-30"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-30"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/401/401f1af448c2ec125a9be7379208ef74.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/223/223d9ee9ebe8d31bc0ccdba64c48ac73.jpg",
+      "https://media.rawg.io/media/screenshots/2b9/2b908c659dbe8b2e86888f126aae73d0.jpg",
+      "https://media.rawg.io/media/screenshots/9e7/9e722327f757c32e3041447521daec7c.jpg",
+      "https://media.rawg.io/media/screenshots/bd1/bd1623c59a4384c0b367904ce876b09c.jpg",
+      "https://media.rawg.io/media/screenshots/5f2/5f245fed069efda8310e1f547281b732.jpg",
+      "https://media.rawg.io/media/screenshots/1cf/1cf72519463b55c7a94382bced1f950f.jpg"
+    ],
+    "desc": "glyphwild",
     "source": "rawg_auto"
   },
   {
