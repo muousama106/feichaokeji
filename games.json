@@ -394,7 +394,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 21,
+    "popularity": 22,
     "rating": "mature",
     "cover": "https://media.rawg.io/media/games/bfc/bfc7b45c6e9d3e21bb1c613c16c088f2.jpeg",
     "screenshots": [
@@ -832,7 +832,7 @@
     ],
     "expectScore": 4,
     "scoreSource": "RAWG用户",
-    "popularity": 7,
+    "popularity": 8,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/games/61d/61d1431d20f9f6e19b27cb89aa4a4402.jpg",
     "screenshots": [
@@ -1573,6 +1573,41 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1018059",
+    "name": "Rayman Legends Retold",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 4,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
+      "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
+      "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
+    ],
+    "desc": "rayman legends retold",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018109",
     "name": "Mafia: The Old Country - Man of Honor",
     "type": "release",
@@ -1633,41 +1668,6 @@
     "cover": "https://media.rawg.io/media/games/a09/a095493defc44ec3ea6484d9c33209af.jpg",
     "screenshots": [],
     "desc": "silver pines",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018059",
-    "name": "Rayman Legends Retold",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 3,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
-      "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
-      "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
-    ],
-    "desc": "rayman legends retold",
     "source": "rawg_auto"
   },
   {
@@ -1934,7 +1934,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 2,
+    "popularity": 3,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/screenshots/61a/61a1283025832d581b5217295a47cb45.jpg",
     "screenshots": [
@@ -2090,6 +2090,37 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1008991",
+    "name": "Denshattack!",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-15"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-15"
+      }
+    ],
+    "expectScore": 5,
+    "scoreSource": "RAWG用户",
+    "popularity": 2,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/4c8/4c87922955d0494dda7ce812a8ee4c6d.jpg",
+    "screenshots": [],
+    "desc": "denshattack",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1015418",
     "name": "Vholume",
     "type": "release",
@@ -2241,37 +2272,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1008991",
-    "name": "Denshattack!",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-15"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-15"
-      }
-    ],
-    "expectScore": 5,
-    "scoreSource": "RAWG用户",
-    "popularity": 2,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/4c8/4c87922955d0494dda7ce812a8ee4c6d.jpg",
-    "screenshots": [],
-    "desc": "denshattack",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018100",
     "name": "Sinking City 2",
     "type": "release",
@@ -2341,6 +2341,43 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020655",
+    "name": "Ultima Underworld II",
+    "type": "release",
+    "genres": [
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-05"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-05"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 2,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cc8/cc8eec6ad0ed69b0f07f03e39504edde.jpg",
+      "https://media.rawg.io/media/screenshots/031/0311edf7dc3912ed0aec257bdc5e2845.jpg",
+      "https://media.rawg.io/media/screenshots/182/182ded848b9499df23b484d914d201eb.jpg",
+      "https://media.rawg.io/media/screenshots/5c8/5c82a3072ca48edcd54635cef087bea6.jpg",
+      "https://media.rawg.io/media/screenshots/7c0/7c0ee5b2d6065fba851698a721cd3062.jpg",
+      "https://media.rawg.io/media/screenshots/0fc/0fc1c84bf449006b1d8d775b3e85992e.jpg"
+    ],
+    "desc": "ultima underworld ii",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1020061",
     "name": "EA SPORTS FC 27",
     "type": "release",
@@ -2376,43 +2413,6 @@
       "https://media.rawg.io/media/screenshots/d9b/d9b0ef34a249647310c5bc7577ce68e3.jpg"
     ],
     "desc": "ea sports fc 27",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020655",
-    "name": "Ultima Underworld II",
-    "type": "release",
-    "genres": [
-      "动作冒险",
-      "RPG"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-05"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-05"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 2,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/0e3/0e3d6514300d857cec6bad4d305ac01b.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/cc8/cc8eec6ad0ed69b0f07f03e39504edde.jpg",
-      "https://media.rawg.io/media/screenshots/031/0311edf7dc3912ed0aec257bdc5e2845.jpg",
-      "https://media.rawg.io/media/screenshots/182/182ded848b9499df23b484d914d201eb.jpg",
-      "https://media.rawg.io/media/screenshots/5c8/5c82a3072ca48edcd54635cef087bea6.jpg",
-      "https://media.rawg.io/media/screenshots/7c0/7c0ee5b2d6065fba851698a721cd3062.jpg",
-      "https://media.rawg.io/media/screenshots/0fc/0fc1c84bf449006b1d8d775b3e85992e.jpg"
-    ],
-    "desc": "ultima underworld ii",
     "source": "rawg_auto"
   },
   {
@@ -2489,6 +2489,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019334",
+    "name": "Stupid Never Dies",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-21"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-21"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 2,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/41c/41c5448f15d06825947791da15489f92.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/633/6333ad5e01f5fd0a5f0b590e068175a6.jpg",
+      "https://media.rawg.io/media/screenshots/c52/c52fc6e3736e37c79095f79f0feb6751.jpg",
+      "https://media.rawg.io/media/screenshots/a34/a34b1775a2ad6a297d6d974ce58467e2.jpg",
+      "https://media.rawg.io/media/screenshots/83f/83f60b9c0aeb5299e154c6cbc876ffd9_iHBrA97.jpg",
+      "https://media.rawg.io/media/screenshots/d94/d94b77cf6f48d7775be5f201feea6c3d.jpg",
+      "https://media.rawg.io/media/screenshots/6c6/6c60371651328eeb61913c1df43d2f0b.jpg"
+    ],
+    "desc": "stupid never dies",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018106",
     "name": "Trine 6: Together in Time",
     "type": "release",
@@ -2560,42 +2596,6 @@
       "https://media.rawg.io/media/screenshots/c2c/c2c15aa0e7534185fa36c3210ee18541.jpg"
     ],
     "desc": "the alters last variable",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019334",
-    "name": "Stupid Never Dies",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-21"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-21"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/41c/41c5448f15d06825947791da15489f92.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/633/6333ad5e01f5fd0a5f0b590e068175a6.jpg",
-      "https://media.rawg.io/media/screenshots/c52/c52fc6e3736e37c79095f79f0feb6751.jpg",
-      "https://media.rawg.io/media/screenshots/a34/a34b1775a2ad6a297d6d974ce58467e2.jpg",
-      "https://media.rawg.io/media/screenshots/83f/83f60b9c0aeb5299e154c6cbc876ffd9_iHBrA97.jpg",
-      "https://media.rawg.io/media/screenshots/d94/d94b77cf6f48d7775be5f201feea6c3d.jpg",
-      "https://media.rawg.io/media/screenshots/6c6/6c60371651328eeb61913c1df43d2f0b.jpg"
-    ],
-    "desc": "stupid never dies",
     "source": "rawg_auto"
   },
   {
@@ -2698,6 +2698,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1016322",
+    "name": "Tenebris Somnia",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-15"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-15"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/97b/97b849dfc43f7634e65c0fccbf6c737d.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/0aa/0aa49a73f67f068f990ca5d91ed0e62a.jpg",
+      "https://media.rawg.io/media/screenshots/ee9/ee9fc9e668ea0d4786e015d7f0ac3308.jpg",
+      "https://media.rawg.io/media/screenshots/d2e/d2e5b8fffb231d70544ea801426bf0b8.jpg",
+      "https://media.rawg.io/media/screenshots/376/376bd24ec49c9183a3162d12a9b1799a.jpg",
+      "https://media.rawg.io/media/screenshots/8ac/8acaeeb74e7917f3768aade70cb53ebd.jpg",
+      "https://media.rawg.io/media/screenshots/bc9/bc928aa4735701e94ff304375041a912.jpg"
+    ],
+    "desc": "tenebris somnia demo",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018409",
     "name": "Guns of Eschaton",
     "type": "release",
@@ -2770,42 +2806,6 @@
       "https://media.rawg.io/media/screenshots/38a/38a5a98488fb3a2957404f95e5326761.jpg"
     ],
     "desc": "the life and suffering of prince jerian",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1016322",
-    "name": "Tenebris Somnia",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-15"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-15"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/97b/97b849dfc43f7634e65c0fccbf6c737d.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/0aa/0aa49a73f67f068f990ca5d91ed0e62a.jpg",
-      "https://media.rawg.io/media/screenshots/ee9/ee9fc9e668ea0d4786e015d7f0ac3308.jpg",
-      "https://media.rawg.io/media/screenshots/d2e/d2e5b8fffb231d70544ea801426bf0b8.jpg",
-      "https://media.rawg.io/media/screenshots/376/376bd24ec49c9183a3162d12a9b1799a.jpg",
-      "https://media.rawg.io/media/screenshots/8ac/8acaeeb74e7917f3768aade70cb53ebd.jpg",
-      "https://media.rawg.io/media/screenshots/bc9/bc928aa4735701e94ff304375041a912.jpg"
-    ],
-    "desc": "tenebris somnia demo",
     "source": "rawg_auto"
   },
   {
@@ -3218,6 +3218,68 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019798",
+    "name": "Silver Palace",
+    "type": "release",
+    "genres": [
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-14"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-14"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg"
+    ],
+    "desc": "silver palace",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021364",
+    "name": "Drunken Goddess Reflux",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-08"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-08"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "",
+    "screenshots": [],
+    "desc": "drunken goddess reflux",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_324141",
     "name": "Brigador Killers",
     "type": "release",
@@ -3493,39 +3555,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1019798",
-    "name": "Silver Palace",
-    "type": "release",
-    "genres": [
-      "动作冒险",
-      "RPG"
-    ],
-    "platforms": [
-      "PC",
-      "PS5"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-14"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-14"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg"
-    ],
-    "desc": "silver palace",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020686",
     "name": "DERELIKT",
     "type": "release",
@@ -3625,6 +3654,41 @@
     "cover": "",
     "screenshots": [],
     "desc": "warhammer 40000 boltgun 2",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019331",
+    "name": "Rubinite",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-23"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-23"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/cb9/cb9abb4076fe41ff934e4319ad015c62.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/000/0003909f399bdca1972d36c2ee9c25b3.jpg",
+      "https://media.rawg.io/media/screenshots/0e6/0e6f5393cd79c30e83208d1c626cec67.jpg",
+      "https://media.rawg.io/media/screenshots/dc4/dc4f45789e0e6ff2c639f24a8f121dc2.jpg",
+      "https://media.rawg.io/media/screenshots/77d/77dbf48ded080e5a31478c17c97b1626.jpg"
+    ],
+    "desc": "rubinite",
     "source": "rawg_auto"
   },
   {
@@ -3792,6 +3856,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020452",
+    "name": "Order of the Sinking Star",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-10-08"
+      },
+      {
+        "region": "CN",
+        "date": "2026-10-08"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/6c5/6c520f630be3a4381bdcc4f68b18a1fe.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/030/030e1fb762f7acdc6c85f06a9c62b61d.jpg",
+      "https://media.rawg.io/media/screenshots/d73/d7397a76620c2bca8dd90dd16da31540.jpg",
+      "https://media.rawg.io/media/screenshots/d88/d88c9bcf610e951149f19a4e01e19961.jpg",
+      "https://media.rawg.io/media/screenshots/0ba/0ba69ddd9386d9c8c675dba7a3428f35.jpg",
+      "https://media.rawg.io/media/screenshots/75d/75d778fb8dd87fa34e36ad8934c30743.jpg",
+      "https://media.rawg.io/media/screenshots/caa/caa83f49260bf25e94f290cd0e20aabb.jpg"
+    ],
+    "desc": "order of the sinking star",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1020678",
     "name": "Thief: The Dark Project Remastered",
     "type": "release",
@@ -3825,41 +3925,6 @@
       "https://media.rawg.io/media/screenshots/d10/d10c073666a2b39da795fef7b4ebe153.jpg"
     ],
     "desc": "thief the dark project remastered",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019331",
-    "name": "Rubinite",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-23"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-23"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/cb9/cb9abb4076fe41ff934e4319ad015c62.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/000/0003909f399bdca1972d36c2ee9c25b3.jpg",
-      "https://media.rawg.io/media/screenshots/0e6/0e6f5393cd79c30e83208d1c626cec67.jpg",
-      "https://media.rawg.io/media/screenshots/dc4/dc4f45789e0e6ff2c639f24a8f121dc2.jpg",
-      "https://media.rawg.io/media/screenshots/77d/77dbf48ded080e5a31478c17c97b1626.jpg"
-    ],
-    "desc": "rubinite",
     "source": "rawg_auto"
   },
   {
@@ -3928,35 +3993,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1021364",
-    "name": "Drunken Goddess Reflux",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "",
-    "screenshots": [],
-    "desc": "drunken goddess reflux",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019939",
     "name": "Serious Sam: Shatterverse",
     "type": "release",
@@ -3992,42 +4028,6 @@
       "https://media.rawg.io/media/screenshots/ab8/ab88922d7f7ed691a0216a0605fd5fe1.jpg"
     ],
     "desc": "serious sam shatterverse",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020452",
-    "name": "Order of the Sinking Star",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-10-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-10-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/6c5/6c520f630be3a4381bdcc4f68b18a1fe.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/030/030e1fb762f7acdc6c85f06a9c62b61d.jpg",
-      "https://media.rawg.io/media/screenshots/d73/d7397a76620c2bca8dd90dd16da31540.jpg",
-      "https://media.rawg.io/media/screenshots/d88/d88c9bcf610e951149f19a4e01e19961.jpg",
-      "https://media.rawg.io/media/screenshots/0ba/0ba69ddd9386d9c8c675dba7a3428f35.jpg",
-      "https://media.rawg.io/media/screenshots/75d/75d778fb8dd87fa34e36ad8934c30743.jpg",
-      "https://media.rawg.io/media/screenshots/caa/caa83f49260bf25e94f290cd0e20aabb.jpg"
-    ],
-    "desc": "order of the sinking star",
     "source": "rawg_auto"
   },
   {
@@ -4136,42 +4136,6 @@
       "https://media.rawg.io/media/screenshots/536/53609bd83ff09464e3fd98104e51fe11.jpg"
     ],
     "desc": "planet zoo 2",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019468",
-    "name": "Supermarket Chaos (2026)",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-30"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-30"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/492/492234c705b5694325dc99e7c29bb386.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/595/5956f3762e520183533ebe901c4af102.jpg",
-      "https://media.rawg.io/media/screenshots/a96/a968ca66655995d64a0b30ace5a69166.jpg",
-      "https://media.rawg.io/media/screenshots/967/967e7e9eeecc31a7c36a2d047b045e89.jpg",
-      "https://media.rawg.io/media/screenshots/aa2/aa26c1963bc05b27b2b3bc6a4ba2fafb.jpg",
-      "https://media.rawg.io/media/screenshots/805/80585f14ade68d11b691246f811d677e.jpg",
-      "https://media.rawg.io/media/screenshots/492/492234c705b5694325dc99e7c29bb386.jpg"
-    ],
-    "desc": "supermarket chaos 2026",
     "source": "rawg_auto"
   },
   {
@@ -5259,6 +5223,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021638",
+    "name": "Night Machine",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-02"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-02"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/0d6/0d6e4e964c4b95c82f7efe6d965c71ef.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/5f6/5f6167944775002f8417338cb56289bc.jpg",
+      "https://media.rawg.io/media/screenshots/2cb/2cb9ead0ddd11b169057a91ffbae18f6.jpg",
+      "https://media.rawg.io/media/screenshots/0e9/0e9948f0045010b47916296213f9d895.jpg",
+      "https://media.rawg.io/media/screenshots/b97/b978b8a8f866e7f0ac9cf935b8f894d9.jpg",
+      "https://media.rawg.io/media/screenshots/260/260e2cd8446103d88a45611cee21f284.jpg",
+      "https://media.rawg.io/media/screenshots/0d6/0d6e4e964c4b95c82f7efe6d965c71ef.jpg"
+    ],
+    "desc": "night machine",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_964145",
     "name": "Fate/Extra Record",
     "type": "release",
@@ -5515,6 +5515,42 @@
       "https://media.rawg.io/media/screenshots/54c/54c8708079199482c2dc32a35b1ace12.jpg"
     ],
     "desc": "halloween the game",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019381",
+    "name": "SOMBRAS: negative frames",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-02"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-02"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/d5f/d5f5bdc4358cc9d6706873a019d40b27.jpg",
+      "https://media.rawg.io/media/screenshots/de1/de1935518131580a8e965bc5d69b1f86.jpg",
+      "https://media.rawg.io/media/screenshots/591/59160b65054da9b155bd24f6feb03252.jpg",
+      "https://media.rawg.io/media/screenshots/161/16122471bef4595bb813407c5341f842.jpg",
+      "https://media.rawg.io/media/screenshots/a1b/a1b36dccc4b94b8be5b6af6e7f922f98.jpg",
+      "https://media.rawg.io/media/screenshots/c2e/c2ebfbc8c338a874211d336c0919f118.jpg"
+    ],
+    "desc": "sombras negative frames",
     "source": "rawg_auto"
   },
   {
@@ -6115,6 +6151,42 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020851",
+    "name": "20 More, Somehow Even Smaller, Mazes",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-17"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-17"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/5a6/5a6bdc173b2e4f42df146dbe52071c48.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f5f/f5fe9f0e017a8d2655a0c800cb358a03.jpg",
+      "https://media.rawg.io/media/screenshots/8aa/8aa407ccc12bcc49fe9ea5245f06a6fc.jpg",
+      "https://media.rawg.io/media/screenshots/f00/f00c1e12d4a3af738e17d2c27e7c89c3.jpg",
+      "https://media.rawg.io/media/screenshots/ac0/ac06e0ae6a538b1966ce42bfdabfe619.jpg",
+      "https://media.rawg.io/media/screenshots/5a6/5a6bdc173b2e4f42df146dbe52071c48.jpg"
+    ],
+    "desc": "20 more somehow even smaller mazes",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019474",
     "name": "Cleaning Up The Puzzle Gallery",
     "type": "release",
@@ -6363,6 +6435,42 @@
       "https://media.rawg.io/media/screenshots/475/475848a01e9b5e72f3de2f2a7967a903.jpg"
     ],
     "desc": "aspis",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021347",
+    "name": "Don't Fret",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-07"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-07"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/a96/a967546a745ffcbf39eae81aac950391.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/cc9/cc99b6d5e405cd775ceb871271f3a502.jpg",
+      "https://media.rawg.io/media/screenshots/b2d/b2dbbe72b0486f93867c158ed58d36fe.jpg",
+      "https://media.rawg.io/media/screenshots/81a/81a79bb0a445c5aa8d7c669bf5fcd6bc.jpg",
+      "https://media.rawg.io/media/screenshots/8b3/8b31ef068e94213a82626f5a15821beb.jpg",
+      "https://media.rawg.io/media/screenshots/482/4828f82fc058fe25797811f5b5889960.jpg",
+      "https://media.rawg.io/media/screenshots/d3c/d3c4f921f014c6b35bd1cfadf3929eeb.jpg"
+    ],
+    "desc": "dont fret",
     "source": "rawg_auto"
   },
   {
@@ -6795,6 +6903,39 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019305",
+    "name": "Scarlet Deer Inn",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏",
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-21"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-21"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/740/740bbafbc5cc0012694ad5ee634188a7.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/740/740bbafbc5cc0012694ad5ee634188a7.jpg"
+    ],
+    "desc": "scarlet deer inn",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1018448",
     "name": "Feed The Pit",
     "type": "release",
@@ -7001,42 +7142,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1019381",
-    "name": "SOMBRAS: negative frames",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-02"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-02"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/d5f/d5f5bdc4358cc9d6706873a019d40b27.jpg",
-      "https://media.rawg.io/media/screenshots/de1/de1935518131580a8e965bc5d69b1f86.jpg",
-      "https://media.rawg.io/media/screenshots/591/59160b65054da9b155bd24f6feb03252.jpg",
-      "https://media.rawg.io/media/screenshots/161/16122471bef4595bb813407c5341f842.jpg",
-      "https://media.rawg.io/media/screenshots/a1b/a1b36dccc4b94b8be5b6af6e7f922f98.jpg",
-      "https://media.rawg.io/media/screenshots/c2e/c2ebfbc8c338a874211d336c0919f118.jpg"
-    ],
-    "desc": "sombras negative frames",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1020338",
     "name": "Konbini Cleanup",
     "type": "release",
@@ -7108,6 +7213,114 @@
       "https://media.rawg.io/media/screenshots/943/9437ab803a882a26595815d04699b843.jpg"
     ],
     "desc": "hr human remains",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021635",
+    "name": "Tiny Fortress",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-10"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-10"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/804/8048d4857edb5de324d48d3b38589c32.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/065/0651821728344ce3f078e47647b51f5a.jpg",
+      "https://media.rawg.io/media/screenshots/6c7/6c7a723b0e118f80811ca525300caea1.jpg",
+      "https://media.rawg.io/media/screenshots/597/5975099ba1f853816c7083fe4fccb64f.jpg",
+      "https://media.rawg.io/media/screenshots/8c9/8c9713fcdf74f84421bbcb7ea20b0c61.jpg",
+      "https://media.rawg.io/media/screenshots/5be/5be11089acd42b91fc5f9fc25ebd7df7.jpg",
+      "https://media.rawg.io/media/screenshots/804/8048d4857edb5de324d48d3b38589c32.jpg"
+    ],
+    "desc": "tiny fortress",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021636",
+    "name": "Waltz and Jam",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-02"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-02"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/bb4/bb4d0733c5febe8414baa2bbd98ebdeb.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/3b8/3b8fc94ae1a884590d7f8686e6a3d910.jpg",
+      "https://media.rawg.io/media/screenshots/cea/cea0b49762abba498ac1ef858f0739dc.jpg",
+      "https://media.rawg.io/media/screenshots/ebe/ebeaf908762b5e49959a14d4509794b2.jpg",
+      "https://media.rawg.io/media/screenshots/ba2/ba2da795c0cd8b6aa24369561675bb58.jpg",
+      "https://media.rawg.io/media/screenshots/b43/b434f0c1390a890cd030995f8824999e.jpg",
+      "https://media.rawg.io/media/screenshots/bb4/bb4d0733c5febe8414baa2bbd98ebdeb.jpg"
+    ],
+    "desc": "waltz and jam",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021641",
+    "name": "Vibe Train",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-26"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-26"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/a0b/a0bfdafc23d75e10aa1ceb76e1cd527b.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b61/b611d714585a0e226bc7f737375a8617.jpg",
+      "https://media.rawg.io/media/screenshots/d88/d880f81448bcd2438cf24c428e473c59.jpg",
+      "https://media.rawg.io/media/screenshots/ac5/ac57a4f53fb19a3b914e08cfded247f6.jpg",
+      "https://media.rawg.io/media/screenshots/699/699cd041a1be360c55fdef02e3e78e66.jpg",
+      "https://media.rawg.io/media/screenshots/0e9/0e9b35f86442031231d933e5c32c8049.jpg",
+      "https://media.rawg.io/media/screenshots/a0b/a0bfdafc23d75e10aa1ceb76e1cd527b.jpg"
+    ],
+    "desc": "vibe train",
     "source": "rawg_auto"
   },
   {
@@ -7756,42 +7969,6 @@
       "https://media.rawg.io/media/screenshots/646/646d96baa7c814f76fef8e52bb97177b.jpg"
     ],
     "desc": "click build repeat",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020241",
-    "name": "Doctor Pigeon Simulator",
-    "type": "release",
-    "genres": [
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-06-30"
-      },
-      {
-        "region": "CN",
-        "date": "2026-06-30"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/20b/20bf79e25a36efd883618dc22a0b34ae.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/fcb/fcbe57a6771037eca90d577696082393.jpg",
-      "https://media.rawg.io/media/screenshots/79d/79dda53c7e0bbe9cdda8bd3f8ff5a9e0.jpg",
-      "https://media.rawg.io/media/screenshots/bff/bffde81e7dbb99d2e79bb8eae54cc3a4.jpg",
-      "https://media.rawg.io/media/screenshots/238/2381d720bd843826afedcee0650327e4.jpg",
-      "https://media.rawg.io/media/screenshots/c5d/c5d2a324db3e5ab124118a0569b5a163.jpg",
-      "https://media.rawg.io/media/screenshots/20b/20bf79e25a36efd883618dc22a0b34ae.jpg"
-    ],
-    "desc": "doctor pigeon simulator",
     "source": "rawg_auto"
   },
   {
@@ -9602,42 +9779,6 @@
       "https://media.rawg.io/media/screenshots/628/6287943cbb3139a1010d76216502fb2f.jpg"
     ],
     "desc": "night record thin walls",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020851",
-    "name": "20 More, Somehow Even Smaller, Mazes",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-17"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-17"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/5a6/5a6bdc173b2e4f42df146dbe52071c48.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/f5f/f5fe9f0e017a8d2655a0c800cb358a03.jpg",
-      "https://media.rawg.io/media/screenshots/8aa/8aa407ccc12bcc49fe9ea5245f06a6fc.jpg",
-      "https://media.rawg.io/media/screenshots/f00/f00c1e12d4a3af738e17d2c27e7c89c3.jpg",
-      "https://media.rawg.io/media/screenshots/ac0/ac06e0ae6a538b1966ce42bfdabfe619.jpg",
-      "https://media.rawg.io/media/screenshots/5a6/5a6bdc173b2e4f42df146dbe52071c48.jpg"
-    ],
-    "desc": "20 more somehow even smaller mazes",
     "source": "rawg_auto"
   },
   {
@@ -11675,42 +11816,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1021347",
-    "name": "Don't Fret",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-07"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-07"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/a96/a967546a745ffcbf39eae81aac950391.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/cc9/cc99b6d5e405cd775ceb871271f3a502.jpg",
-      "https://media.rawg.io/media/screenshots/b2d/b2dbbe72b0486f93867c158ed58d36fe.jpg",
-      "https://media.rawg.io/media/screenshots/81a/81a79bb0a445c5aa8d7c669bf5fcd6bc.jpg",
-      "https://media.rawg.io/media/screenshots/8b3/8b31ef068e94213a82626f5a15821beb.jpg",
-      "https://media.rawg.io/media/screenshots/482/4828f82fc058fe25797811f5b5889960.jpg",
-      "https://media.rawg.io/media/screenshots/d3c/d3c4f921f014c6b35bd1cfadf3929eeb.jpg"
-    ],
-    "desc": "dont fret",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1021473",
     "name": "Dupery: A Game of Solo Deduction",
     "type": "release",
@@ -12143,6 +12248,78 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021631",
+    "name": "Rock and Found",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-16"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-16"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/aa3/aa393d2f6a016a3e9b560b70ecf462e7.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f3f/f3ff8a428434e93b1b6a9bc1e5c67317.jpg",
+      "https://media.rawg.io/media/screenshots/2d6/2d6864a7d83e527fad71ab276cd1ef71.jpg",
+      "https://media.rawg.io/media/screenshots/d4c/d4c3bb81cb9beaddfee4a5e58e1bd869.jpg",
+      "https://media.rawg.io/media/screenshots/b09/b098d915b5d8de9f4070d8e6a8aec1e7.jpg",
+      "https://media.rawg.io/media/screenshots/27b/27b49c30f31741c65eb859cc53b89ae5.jpg",
+      "https://media.rawg.io/media/screenshots/aa3/aa393d2f6a016a3e9b560b70ecf462e7.jpg"
+    ],
+    "desc": "rock and found",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021637",
+    "name": "Video Game Menu: The Game",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-21"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-21"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/768/76827973aa6ee884bae36a8d39924c24.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4d6/4d69a90bc41dc2a51646466b2b2e2dc1.jpg",
+      "https://media.rawg.io/media/screenshots/c64/c64a5d6bbbbc4c5b81b60da3ca4ea361.jpg",
+      "https://media.rawg.io/media/screenshots/cd1/cd1727a9222eb1e2b25402ec1e475629.jpg",
+      "https://media.rawg.io/media/screenshots/613/6132cfb492e9cca4095a1d3a82b7f3f7.jpg",
+      "https://media.rawg.io/media/screenshots/b7c/b7cc18a36bad2a962682a8a943d40e65.jpg",
+      "https://media.rawg.io/media/screenshots/768/76827973aa6ee884bae36a8d39924c24.jpg"
+    ],
+    "desc": "video game menu the game",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1021592",
     "name": "Slow Roads",
     "type": "release",
@@ -12464,114 +12641,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1021638",
-    "name": "Night Machine",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-02"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-02"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/0d6/0d6e4e964c4b95c82f7efe6d965c71ef.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/5f6/5f6167944775002f8417338cb56289bc.jpg",
-      "https://media.rawg.io/media/screenshots/2cb/2cb9ead0ddd11b169057a91ffbae18f6.jpg",
-      "https://media.rawg.io/media/screenshots/0e9/0e9948f0045010b47916296213f9d895.jpg",
-      "https://media.rawg.io/media/screenshots/b97/b978b8a8f866e7f0ac9cf935b8f894d9.jpg",
-      "https://media.rawg.io/media/screenshots/260/260e2cd8446103d88a45611cee21f284.jpg",
-      "https://media.rawg.io/media/screenshots/0d6/0d6e4e964c4b95c82f7efe6d965c71ef.jpg"
-    ],
-    "desc": "night machine",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1021631",
-    "name": "Rock and Found",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-16"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-16"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/aa3/aa393d2f6a016a3e9b560b70ecf462e7.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/f3f/f3ff8a428434e93b1b6a9bc1e5c67317.jpg",
-      "https://media.rawg.io/media/screenshots/2d6/2d6864a7d83e527fad71ab276cd1ef71.jpg",
-      "https://media.rawg.io/media/screenshots/d4c/d4c3bb81cb9beaddfee4a5e58e1bd869.jpg",
-      "https://media.rawg.io/media/screenshots/b09/b098d915b5d8de9f4070d8e6a8aec1e7.jpg",
-      "https://media.rawg.io/media/screenshots/27b/27b49c30f31741c65eb859cc53b89ae5.jpg",
-      "https://media.rawg.io/media/screenshots/aa3/aa393d2f6a016a3e9b560b70ecf462e7.jpg"
-    ],
-    "desc": "rock and found",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1021637",
-    "name": "Video Game Menu: The Game",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-21"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-21"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/768/76827973aa6ee884bae36a8d39924c24.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/4d6/4d69a90bc41dc2a51646466b2b2e2dc1.jpg",
-      "https://media.rawg.io/media/screenshots/c64/c64a5d6bbbbc4c5b81b60da3ca4ea361.jpg",
-      "https://media.rawg.io/media/screenshots/cd1/cd1727a9222eb1e2b25402ec1e475629.jpg",
-      "https://media.rawg.io/media/screenshots/613/6132cfb492e9cca4095a1d3a82b7f3f7.jpg",
-      "https://media.rawg.io/media/screenshots/b7c/b7cc18a36bad2a962682a8a943d40e65.jpg",
-      "https://media.rawg.io/media/screenshots/768/76827973aa6ee884bae36a8d39924c24.jpg"
-    ],
-    "desc": "video game menu the game",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019873",
     "name": "Dreamcards",
     "type": "release",
@@ -12708,39 +12777,6 @@
       "https://media.rawg.io/media/screenshots/44e/44eb161810779d72564de735ebeb7402.jpg"
     ],
     "desc": "click the button loopcap",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019305",
-    "name": "Scarlet Deer Inn",
-    "type": "release",
-    "genres": [
-      "MMO",
-      "独立游戏",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-21"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-21"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/740/740bbafbc5cc0012694ad5ee634188a7.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/740/740bbafbc5cc0012694ad5ee634188a7.jpg"
-    ],
-    "desc": "scarlet deer inn",
     "source": "rawg_auto"
   },
   {
@@ -13605,6 +13641,114 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021619",
+    "name": "Dressmaker",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-21"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-21"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/275/275172fb46dfc6a23d4252e138ef6416.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/4c6/4c67c79ef9293c9e38de7b819b2283a2.jpg",
+      "https://media.rawg.io/media/screenshots/e54/e549b854383cc14c8f4659dd79fadf6b.jpg",
+      "https://media.rawg.io/media/screenshots/be2/be2ac5d0885ff03871cab9ce6d414adf.jpg",
+      "https://media.rawg.io/media/screenshots/7a3/7a3450b88c55fe4d08f8556440da94bd.jpg",
+      "https://media.rawg.io/media/screenshots/c94/c944ccdc9625f1e002c23a6dbce11c62.jpg",
+      "https://media.rawg.io/media/screenshots/275/275172fb46dfc6a23d4252e138ef6416.jpg"
+    ],
+    "desc": "dressmaker",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021632",
+    "name": "Hope Timbre",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-03"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-03"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/592/5927d5b617b37f4efb2dcee6d71eeebc.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/6d7/6d7521131cec409ca933bdd14084c3db.jpg",
+      "https://media.rawg.io/media/screenshots/c15/c15e300414c3de9383a07a346d2c483e.jpg",
+      "https://media.rawg.io/media/screenshots/219/219b8f9667aa19a6e2cfdafd50c92a66.jpg",
+      "https://media.rawg.io/media/screenshots/75c/75cf1ef30315a64d869b0e8e6612a104.jpg",
+      "https://media.rawg.io/media/screenshots/cea/ceaad8c8e3259885957dfa78af67ae86.jpg",
+      "https://media.rawg.io/media/screenshots/592/5927d5b617b37f4efb2dcee6d71eeebc.jpg"
+    ],
+    "desc": "hope timbre",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021563",
+    "name": "The Bird of the North",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-17"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-17"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/277/27754bef5e5bd874cd6857c017801bda.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/5e1/5e1d75711ebf1149fcca0ec919f24c51.jpg",
+      "https://media.rawg.io/media/screenshots/f0c/f0cc3752aa520b50a1de9459c33474df.jpg",
+      "https://media.rawg.io/media/screenshots/76e/76e6cdd6420a53ebb655e1fcfab27abc.jpg",
+      "https://media.rawg.io/media/screenshots/e92/e92d3da2565c4857f336a3ff493b88bb.jpg",
+      "https://media.rawg.io/media/screenshots/3b4/3b485e7b9c53a208450025576f23e6fc.jpg",
+      "https://media.rawg.io/media/screenshots/277/27754bef5e5bd874cd6857c017801bda.jpg"
+    ],
+    "desc": "the bird of the north",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1021580",
     "name": "Hull Rupture",
     "type": "release",
@@ -13677,11 +13821,11 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1021563",
-    "name": "The Bird of the North",
+    "id": "rawg_1020689",
+    "name": "HavenCraft",
     "type": "release",
     "genres": [
-      "独立游戏"
+      "动作冒险"
     ],
     "platforms": [
       "PC"
@@ -13689,35 +13833,36 @@
     "releases": [
       {
         "region": "GLOBAL",
-        "date": "2026-09-17"
+        "date": "2026-12-08"
       },
       {
         "region": "CN",
-        "date": "2026-09-17"
+        "date": "2026-12-08"
       }
     ],
     "expectScore": null,
     "scoreSource": "暂无",
     "popularity": 0,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/277/27754bef5e5bd874cd6857c017801bda.jpg",
+    "cover": "https://media.rawg.io/media/screenshots/928/928f941b3ea455cd3d8b46a8e862c040.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/5e1/5e1d75711ebf1149fcca0ec919f24c51.jpg",
-      "https://media.rawg.io/media/screenshots/f0c/f0cc3752aa520b50a1de9459c33474df.jpg",
-      "https://media.rawg.io/media/screenshots/76e/76e6cdd6420a53ebb655e1fcfab27abc.jpg",
-      "https://media.rawg.io/media/screenshots/e92/e92d3da2565c4857f336a3ff493b88bb.jpg",
-      "https://media.rawg.io/media/screenshots/3b4/3b485e7b9c53a208450025576f23e6fc.jpg",
-      "https://media.rawg.io/media/screenshots/277/27754bef5e5bd874cd6857c017801bda.jpg"
+      "https://media.rawg.io/media/screenshots/5e0/5e0ccbe92be7e01a056719faebc53f3f.jpg",
+      "https://media.rawg.io/media/screenshots/5af/5af127cbbd69bca071d578b3e3f6f1f3.jpg",
+      "https://media.rawg.io/media/screenshots/26f/26f3688520ad22230c50e01b0570ba94.jpg",
+      "https://media.rawg.io/media/screenshots/5ab/5abe3212d3223846a205323480ae21c8.jpg",
+      "https://media.rawg.io/media/screenshots/92e/92e54b0f6c69771dc089e2063f978958.jpg",
+      "https://media.rawg.io/media/screenshots/471/471299b031a6ed502a3de8f9124dc6bc.jpg"
     ],
-    "desc": "the bird of the north",
+    "desc": "havencraft",
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1021619",
-    "name": "Dressmaker",
+    "id": "rawg_1021326",
+    "name": "Embrasure",
     "type": "release",
     "genres": [
-      "独立游戏"
+      "策略",
+      "模拟经营"
     ],
     "platforms": [
       "PC"
@@ -13725,63 +13870,27 @@
     "releases": [
       {
         "region": "GLOBAL",
-        "date": "2026-09-21"
+        "date": "2026-12-10"
       },
       {
         "region": "CN",
-        "date": "2026-09-21"
+        "date": "2026-12-10"
       }
     ],
     "expectScore": null,
     "scoreSource": "暂无",
     "popularity": 0,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/275/275172fb46dfc6a23d4252e138ef6416.jpg",
+    "cover": "https://media.rawg.io/media/screenshots/f59/f5915335ba83ad1a32b1cc183b82090d.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/4c6/4c67c79ef9293c9e38de7b819b2283a2.jpg",
-      "https://media.rawg.io/media/screenshots/e54/e549b854383cc14c8f4659dd79fadf6b.jpg",
-      "https://media.rawg.io/media/screenshots/be2/be2ac5d0885ff03871cab9ce6d414adf.jpg",
-      "https://media.rawg.io/media/screenshots/7a3/7a3450b88c55fe4d08f8556440da94bd.jpg",
-      "https://media.rawg.io/media/screenshots/c94/c944ccdc9625f1e002c23a6dbce11c62.jpg",
-      "https://media.rawg.io/media/screenshots/275/275172fb46dfc6a23d4252e138ef6416.jpg"
+      "https://media.rawg.io/media/screenshots/9b7/9b79fe5e3f8b1eb63fd3335811ff5999.jpg",
+      "https://media.rawg.io/media/screenshots/7bd/7bdc28b860b6629ebb0e5a4c119244a7.jpg",
+      "https://media.rawg.io/media/screenshots/0fe/0fe4fb1c70b3f1b994449a2b1d04458d.jpg",
+      "https://media.rawg.io/media/screenshots/a28/a2845894c4dc4886179cf8f507d042ea.jpg",
+      "https://media.rawg.io/media/screenshots/edd/edd10b6514197127996c5a4386c93a09.jpg",
+      "https://media.rawg.io/media/screenshots/16e/16ed2312368db745d0b9f44269e27053.jpg"
     ],
-    "desc": "dressmaker",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1021632",
-    "name": "Hope Timbre",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-03"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-03"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/592/5927d5b617b37f4efb2dcee6d71eeebc.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/6d7/6d7521131cec409ca933bdd14084c3db.jpg",
-      "https://media.rawg.io/media/screenshots/c15/c15e300414c3de9383a07a346d2c483e.jpg",
-      "https://media.rawg.io/media/screenshots/219/219b8f9667aa19a6e2cfdafd50c92a66.jpg",
-      "https://media.rawg.io/media/screenshots/75c/75cf1ef30315a64d869b0e8e6612a104.jpg",
-      "https://media.rawg.io/media/screenshots/cea/ceaad8c8e3259885957dfa78af67ae86.jpg",
-      "https://media.rawg.io/media/screenshots/592/5927d5b617b37f4efb2dcee6d71eeebc.jpg"
-    ],
-    "desc": "hope timbre",
+    "desc": "embrasure",
     "source": "rawg_auto"
   },
   {
@@ -14103,115 +14212,6 @@
       "https://media.rawg.io/media/screenshots/c94/c945a589d51097dd6bfef85c0d0128b4.jpg"
     ],
     "desc": "undergrounded",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020227",
-    "name": "[Bober Bros] Last Pill Bar",
-    "type": "release",
-    "genres": [
-      "MMO",
-      "独立游戏",
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-01"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-01"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/ee9/ee94820160c7a96cdb8797b5611b6cb4.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/8a3/8a3aa2070380f4cd1af17b2b819f6efc.jpg",
-      "https://media.rawg.io/media/screenshots/b23/b2324c3c79c1d1f06d1bca338f627551.jpg",
-      "https://media.rawg.io/media/screenshots/c20/c204c7a29b26e5ad2780296d8a84f119.jpg",
-      "https://media.rawg.io/media/screenshots/d16/d16de04a0849e1699eac15918877296f.jpg",
-      "https://media.rawg.io/media/screenshots/de5/de564aa452ac3029e0ea035c0737c125.jpg",
-      "https://media.rawg.io/media/screenshots/ee9/ee94820160c7a96cdb8797b5611b6cb4.jpg"
-    ],
-    "desc": "bober bros last pill bar",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020226",
-    "name": "Bloodmoon Survivors",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-08-05"
-      },
-      {
-        "region": "CN",
-        "date": "2026-08-05"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/3ef/3ef2b8fd845585cc55d0d4efd5f2d2ef.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/c1b/c1b458c317d8515bfcedaeb6b3cbff76.jpg",
-      "https://media.rawg.io/media/screenshots/942/942bd3c05252fcd796c4cccb77092abd.jpg",
-      "https://media.rawg.io/media/screenshots/79f/79f8d1adf7088a966e1737a7a77ed29a.jpg",
-      "https://media.rawg.io/media/screenshots/297/297a37bddfec684ecbfa834d4a3d084c.jpg",
-      "https://media.rawg.io/media/screenshots/79a/79aa889cc35013fccf46302ac65892ff.jpg",
-      "https://media.rawg.io/media/screenshots/3ef/3ef2b8fd845585cc55d0d4efd5f2d2ef.jpg"
-    ],
-    "desc": "bloodmoon survivors",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020232",
-    "name": "BULK (2026)",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-04"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-04"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/140/1402b8722ee0c462dfe6811b0c376368.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/56b/56bd083ec3529bdf912c8fc4d5ffc45c.jpg",
-      "https://media.rawg.io/media/screenshots/e73/e73fb888db972d6f8ba06061d3f8c23a.jpg",
-      "https://media.rawg.io/media/screenshots/bc7/bc7cd74554d4e0900f1eecf2683d90f0.jpg",
-      "https://media.rawg.io/media/screenshots/e1d/e1db4e3080d4e3ad971d8572b70ec14e.jpg",
-      "https://media.rawg.io/media/screenshots/140/1402b8722ee0c462dfe6811b0c376368.jpg"
-    ],
-    "desc": "bulk 2026",
     "source": "rawg_auto"
   }
 ]
