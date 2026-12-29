@@ -686,7 +686,7 @@
     ],
     "expectScore": 4,
     "scoreSource": "RAWG用户",
-    "popularity": 11,
+    "popularity": 10,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/games/c86/c8696c763ec825c6e4d49efbf2635a26.jpg",
     "screenshots": [
@@ -793,7 +793,7 @@
     ],
     "expectScore": 5,
     "scoreSource": "RAWG用户",
-    "popularity": 8,
+    "popularity": 9,
     "rating": "teen",
     "cover": "https://media.rawg.io/media/games/c3b/c3bc70310175785b0c9d7bfc93624d5f.jpg",
     "screenshots": [
@@ -1882,35 +1882,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1019462",
-    "name": "ReStory: Chill Electronics Repairs",
-    "type": "release",
-    "genres": [
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-08-06"
-      },
-      {
-        "region": "CN",
-        "date": "2026-08-06"
-      }
-    ],
-    "expectScore": 4,
-    "scoreSource": "RAWG用户",
-    "popularity": 3,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/2cd/2cd7d6ee3f03cf92dc5db3249f6ab451.jpg",
-    "screenshots": [],
-    "desc": "restory chill electronics repairs",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1017927",
     "name": "Queen's Domain",
     "type": "release",
@@ -1941,6 +1912,35 @@
       "https://media.rawg.io/media/screenshots/61a/61a1283025832d581b5217295a47cb45.jpg"
     ],
     "desc": "queens domain",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019462",
+    "name": "ReStory: Chill Electronics Repairs",
+    "type": "release",
+    "genres": [
+      "模拟经营"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-08-06"
+      },
+      {
+        "region": "CN",
+        "date": "2026-08-06"
+      }
+    ],
+    "expectScore": 4,
+    "scoreSource": "RAWG用户",
+    "popularity": 3,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/2cd/2cd7d6ee3f03cf92dc5db3249f6ab451.jpg",
+    "screenshots": [],
+    "desc": "restory chill electronics repairs",
     "source": "rawg_auto"
   },
   {
@@ -2051,6 +2051,45 @@
       "https://media.rawg.io/media/screenshots/2be/2be279f15824d0dfdb1c1499569e4e6f.jpg"
     ],
     "desc": "trails in the sky 2nd chapter",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1018094",
+    "name": "Stranger Than Heaven",
+    "type": "release",
+    "genres": [
+      "独立游戏",
+      "动作冒险",
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2027-01-15"
+      },
+      {
+        "region": "CN",
+        "date": "2027-01-15"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 2,
+    "rating": "mature",
+    "cover": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
+      "https://media.rawg.io/media/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
+      "https://media.rawg.io/media/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
+      "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
+      "https://media.rawg.io/media/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
+    ],
+    "desc": "stranger than heaven",
     "source": "rawg_auto"
   },
   {
@@ -2190,45 +2229,6 @@
       "https://media.rawg.io/media/screenshots/547/54778745a12121bf55bd1a46813018d6.jpeg"
     ],
     "desc": "duskfade",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018094",
-    "name": "Stranger Than Heaven",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险",
-      "RPG"
-    ],
-    "platforms": [
-      "PC",
-      "PS5",
-      "Xbox"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2027-01-15"
-      },
-      {
-        "region": "CN",
-        "date": "2027-01-15"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 2,
-    "rating": "mature",
-    "cover": "https://media.rawg.io/media/games/d81/d813ab759628d14efa6754e7664ca317.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/55e/55ea3acc81e2c46aa2ce6ab12bfaf1b0.jpg",
-      "https://media.rawg.io/media/screenshots/56f/56ff7ab99fd56381c1ea7e16930ac888.jpg",
-      "https://media.rawg.io/media/screenshots/44b/44b93905cf0c5ef7478f2f62235fb099.jpg",
-      "https://media.rawg.io/media/screenshots/3ac/3ace5cec448b85584a95658dbd870dd9.jpg",
-      "https://media.rawg.io/media/screenshots/f1b/f1b45a6f3a0b4d88432c246f47bfa50f.jpg"
-    ],
-    "desc": "stranger than heaven",
     "source": "rawg_auto"
   },
   {
@@ -3185,6 +3185,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1021364",
+    "name": "Drunken Goddess Reflux",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-08"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-08"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "",
+    "screenshots": [],
+    "desc": "drunken goddess reflux",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_998661",
     "name": "Beautiful Light",
     "type": "release",
@@ -3248,35 +3277,6 @@
       "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg"
     ],
     "desc": "silver palace",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1021364",
-    "name": "Drunken Goddess Reflux",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-08"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-08"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "",
-    "screenshots": [],
-    "desc": "drunken goddess reflux",
     "source": "rawg_auto"
   },
   {
@@ -5827,6 +5827,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1020878",
+    "name": "Hillthorn",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-10"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-10"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "",
+    "screenshots": [],
+    "desc": "hillthorn",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_1019366",
     "name": "Dead Weight (2026)",
     "type": "release",
@@ -6184,6 +6213,42 @@
       "https://media.rawg.io/media/screenshots/5a6/5a6bdc173b2e4f42df146dbe52071c48.jpg"
     ],
     "desc": "20 more somehow even smaller mazes",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1021630",
+    "name": "Seoul Zombie City",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-12-04"
+      },
+      {
+        "region": "CN",
+        "date": "2026-12-04"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/231/2315fc0f5ca217aadaef07916e732456.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/b8b/b8b7658a7b34266bf9afadeff6b72c3c.jpg",
+      "https://media.rawg.io/media/screenshots/606/60635b640a92ed2e11968bcd9b87afda.jpg",
+      "https://media.rawg.io/media/screenshots/5f8/5f8fc57a84eefdd83872b7bf764c2e5c.jpg",
+      "https://media.rawg.io/media/screenshots/5fe/5fe882eb4d366cdf98e74c83347e952d.jpg",
+      "https://media.rawg.io/media/screenshots/13c/13cd15a5ec3ad97071028d90a7a318a0.jpg",
+      "https://media.rawg.io/media/screenshots/231/2315fc0f5ca217aadaef07916e732456.jpg"
+    ],
+    "desc": "seoul zombie city",
     "source": "rawg_auto"
   },
   {
@@ -6933,43 +6998,6 @@
       "https://media.rawg.io/media/screenshots/740/740bbafbc5cc0012694ad5ee634188a7.jpg"
     ],
     "desc": "scarlet deer inn",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1018448",
-    "name": "Feed The Pit",
-    "type": "release",
-    "genres": [
-      "独立游戏",
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-01"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-01"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/27c/27ce4aa97056a39b90a8dbacd0892ad8.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/e91/e914beb7533ff92ab264442327901cb8.jpg",
-      "https://media.rawg.io/media/screenshots/9b1/9b1e62a8be65ae0b9d45e5da5bc7db05.jpg",
-      "https://media.rawg.io/media/screenshots/e7f/e7fca751117c738fa00a1f53106a057c.jpg",
-      "https://media.rawg.io/media/screenshots/315/315b02d3c1a094b7ddab0dd890094b04.jpg",
-      "https://media.rawg.io/media/screenshots/b98/b9804837cbe777be8f6d328470b06f8d.jpg",
-      "https://media.rawg.io/media/screenshots/27c/27ce4aa97056a39b90a8dbacd0892ad8.jpg"
-    ],
-    "desc": "feed the pit",
     "source": "rawg_auto"
   },
   {
@@ -8144,35 +8172,6 @@
       "https://media.rawg.io/media/screenshots/32f/32fdd5e361e9303623b86b760b2d9cd7.jpg"
     ],
     "desc": "hot foots",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020878",
-    "name": "Hillthorn",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-10"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-10"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "",
-    "screenshots": [],
-    "desc": "hillthorn",
     "source": "rawg_auto"
   },
   {
@@ -10886,42 +10885,6 @@
       "https://media.rawg.io/media/screenshots/48e/48e7f74bbe7afb7b0f2f443887cec6e1.jpg"
     ],
     "desc": "method in the witchness",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1021630",
-    "name": "Seoul Zombie City",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-12-04"
-      },
-      {
-        "region": "CN",
-        "date": "2026-12-04"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/231/2315fc0f5ca217aadaef07916e732456.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/b8b/b8b7658a7b34266bf9afadeff6b72c3c.jpg",
-      "https://media.rawg.io/media/screenshots/606/60635b640a92ed2e11968bcd9b87afda.jpg",
-      "https://media.rawg.io/media/screenshots/5f8/5f8fc57a84eefdd83872b7bf764c2e5c.jpg",
-      "https://media.rawg.io/media/screenshots/5fe/5fe882eb4d366cdf98e74c83347e952d.jpg",
-      "https://media.rawg.io/media/screenshots/13c/13cd15a5ec3ad97071028d90a7a318a0.jpg",
-      "https://media.rawg.io/media/screenshots/231/2315fc0f5ca217aadaef07916e732456.jpg"
-    ],
-    "desc": "seoul zombie city",
     "source": "rawg_auto"
   },
   {
@@ -14212,6 +14175,44 @@
       "https://media.rawg.io/media/screenshots/c94/c945a589d51097dd6bfef85c0d0128b4.jpg"
     ],
     "desc": "undergrounded",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020227",
+    "name": "[Bober Bros] Last Pill Bar",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏",
+      "模拟经营"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-01"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-01"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 0,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/ee9/ee94820160c7a96cdb8797b5611b6cb4.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/8a3/8a3aa2070380f4cd1af17b2b819f6efc.jpg",
+      "https://media.rawg.io/media/screenshots/b23/b2324c3c79c1d1f06d1bca338f627551.jpg",
+      "https://media.rawg.io/media/screenshots/c20/c204c7a29b26e5ad2780296d8a84f119.jpg",
+      "https://media.rawg.io/media/screenshots/d16/d16de04a0849e1699eac15918877296f.jpg",
+      "https://media.rawg.io/media/screenshots/de5/de564aa452ac3029e0ea035c0737c125.jpg",
+      "https://media.rawg.io/media/screenshots/ee9/ee94820160c7a96cdb8797b5611b6cb4.jpg"
+    ],
+    "desc": "bober bros last pill bar",
     "source": "rawg_auto"
   }
 ]
