@@ -1387,7 +1387,11 @@
     "rating": "teen",
     "cover": "https://media.rawg.io/media/games/4a5/4a5865eca8376e08a8e31ce278b5248f.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/ab1/ab1ae298a818be904320eb347aa5b93f.jpg"
+      "https://media.rawg.io/media/screenshots/329/3299b5f458e9043723555fa223f9ebde.jpg",
+      "https://media.rawg.io/media/screenshots/743/743aa8542f897fd689c26c61efdef6f4.jpg",
+      "https://media.rawg.io/media/screenshots/38b/38b63244bf089c524c8e9d4dd7ea7ada.jpg",
+      "https://media.rawg.io/media/screenshots/0f9/0f951828b10ade90e6142c12bf9627df.jpg",
+      "https://media.rawg.io/media/screenshots/1a8/1a8b0d933803714a3cfaee25caf93014.jpg"
     ],
     "desc": "metro 2039",
     "source": "rawg_auto"
@@ -1960,42 +1964,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1019698",
-    "name": "Well Dweller",
-    "type": "release",
-    "genres": [
-      "动作冒险"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-09-21"
-      },
-      {
-        "region": "CN",
-        "date": "2026-09-21"
-      }
-    ],
-    "expectScore": 4,
-    "scoreSource": "RAWG用户",
-    "popularity": 3,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/38d/38d60abc464f6ddee22f8f3bcb10d4c0.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/f25/f25d3ef04d9b8a58cce39029e1080401.jpg",
-      "https://media.rawg.io/media/screenshots/354/354a33f130cd2b3caac8b4bc2bd93bba.jpg",
-      "https://media.rawg.io/media/screenshots/bd3/bd3f5ea98a891a48e2026782940987ba.jpg",
-      "https://media.rawg.io/media/screenshots/ee8/ee8f9472350fa927ddf028419474527a.jpg",
-      "https://media.rawg.io/media/screenshots/1c3/1c38258780abcff3da6861e99b149704.jpg",
-      "https://media.rawg.io/media/screenshots/823/823b977126fee7cdc467cfc866423157.jpg"
-    ],
-    "desc": "well dweller",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1018134",
     "name": "Final Fantasy Resonance",
     "type": "release",
@@ -2032,6 +2000,42 @@
       "https://media.rawg.io/media/screenshots/d4c/d4c7d9bf29b5f294444afebac80f0a67.jpg"
     ],
     "desc": "final fantasy resonance",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1019698",
+    "name": "Well Dweller",
+    "type": "release",
+    "genres": [
+      "动作冒险"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-09-21"
+      },
+      {
+        "region": "CN",
+        "date": "2026-09-21"
+      }
+    ],
+    "expectScore": 4,
+    "scoreSource": "RAWG用户",
+    "popularity": 3,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/38d/38d60abc464f6ddee22f8f3bcb10d4c0.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/f25/f25d3ef04d9b8a58cce39029e1080401.jpg",
+      "https://media.rawg.io/media/screenshots/354/354a33f130cd2b3caac8b4bc2bd93bba.jpg",
+      "https://media.rawg.io/media/screenshots/bd3/bd3f5ea98a891a48e2026782940987ba.jpg",
+      "https://media.rawg.io/media/screenshots/ee8/ee8f9472350fa927ddf028419474527a.jpg",
+      "https://media.rawg.io/media/screenshots/1c3/1c38258780abcff3da6861e99b149704.jpg",
+      "https://media.rawg.io/media/screenshots/823/823b977126fee7cdc467cfc866423157.jpg"
+    ],
+    "desc": "well dweller",
     "source": "rawg_auto"
   },
   {
@@ -2857,6 +2861,35 @@
     "source": "rawg_auto"
   },
   {
+    "id": "rawg_1019885",
+    "name": "How to Fish",
+    "type": "release",
+    "genres": [
+      "模拟经营"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-08-20"
+      },
+      {
+        "region": "CN",
+        "date": "2026-08-20"
+      }
+    ],
+    "expectScore": 4,
+    "scoreSource": "RAWG用户",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/games/d96/d967a44fc7eb6ab5bf856e3e20785f2b.jpg",
+    "screenshots": [],
+    "desc": "how to fish",
+    "source": "rawg_auto"
+  },
+  {
     "id": "rawg_983205",
     "name": "The Relic: First Guardian",
     "type": "release",
@@ -2924,35 +2957,6 @@
       "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
     ],
     "desc": "cronos lazarus",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1019885",
-    "name": "How to Fish",
-    "type": "release",
-    "genres": [
-      "模拟经营"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-08-20"
-      },
-      {
-        "region": "CN",
-        "date": "2026-08-20"
-      }
-    ],
-    "expectScore": 4,
-    "scoreSource": "RAWG用户",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/games/d96/d967a44fc7eb6ab5bf856e3e20785f2b.jpg",
-    "screenshots": [],
-    "desc": "how to fish",
     "source": "rawg_auto"
   },
   {
@@ -3298,43 +3302,6 @@
     "source": "rawg_auto"
   },
   {
-    "id": "rawg_1020034",
-    "name": "Machine Party",
-    "type": "release",
-    "genres": [
-      "MMO",
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-07-30"
-      },
-      {
-        "region": "CN",
-        "date": "2026-07-30"
-      }
-    ],
-    "expectScore": 5,
-    "scoreSource": "RAWG用户",
-    "popularity": 1,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/d09/d09f94d03b29e12136cfe9f49bacd2b6.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/9b2/9b26360c3131435b0f7465f5b3d6f456.jpg",
-      "https://media.rawg.io/media/screenshots/eec/eeccfff5c37a52062bccaf00b351206d.jpg",
-      "https://media.rawg.io/media/screenshots/f70/f704fe2cc0ae94314a973a943199fadc.jpg",
-      "https://media.rawg.io/media/screenshots/2d7/2d7826babd12f344bf363091841b7c30.jpg",
-      "https://media.rawg.io/media/screenshots/68e/68eb937fe0eab69a58aa8e1e6f52a1d1.jpg",
-      "https://media.rawg.io/media/screenshots/d09/d09f94d03b29e12136cfe9f49bacd2b6.jpg"
-    ],
-    "desc": "machine party",
-    "source": "rawg_auto"
-  },
-  {
     "id": "rawg_1019499",
     "name": "Sovereign Tower",
     "type": "release",
@@ -3369,6 +3336,43 @@
       "https://media.rawg.io/media/screenshots/6de/6de02ea82debfb7048715d28ac28a247.jpg"
     ],
     "desc": "sovereign tower",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020034",
+    "name": "Machine Party",
+    "type": "release",
+    "genres": [
+      "MMO",
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-07-30"
+      },
+      {
+        "region": "CN",
+        "date": "2026-07-30"
+      }
+    ],
+    "expectScore": 5,
+    "scoreSource": "RAWG用户",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/d09/d09f94d03b29e12136cfe9f49bacd2b6.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/9b2/9b26360c3131435b0f7465f5b3d6f456.jpg",
+      "https://media.rawg.io/media/screenshots/eec/eeccfff5c37a52062bccaf00b351206d.jpg",
+      "https://media.rawg.io/media/screenshots/f70/f704fe2cc0ae94314a973a943199fadc.jpg",
+      "https://media.rawg.io/media/screenshots/2d7/2d7826babd12f344bf363091841b7c30.jpg",
+      "https://media.rawg.io/media/screenshots/68e/68eb937fe0eab69a58aa8e1e6f52a1d1.jpg",
+      "https://media.rawg.io/media/screenshots/d09/d09f94d03b29e12136cfe9f49bacd2b6.jpg"
+    ],
+    "desc": "machine party",
     "source": "rawg_auto"
   },
   {
@@ -4180,9 +4184,13 @@
     "scoreSource": "暂无",
     "popularity": 1,
     "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg",
+    "cover": "https://media.rawg.io/media/screenshots/bc6/bc65f7dcee3d4dd2b0692deeb37f7518.jpg",
     "screenshots": [
-      "https://media.rawg.io/media/screenshots/7ae/7ae90da8257556877d0e75f30e587abb.jpeg"
+      "https://media.rawg.io/media/screenshots/103/1034f1cd48676ae51e732d2eb15efdd6.jpg",
+      "https://media.rawg.io/media/screenshots/807/807bbebf6d952ec14f6009912f6933ca_3KRQfs9.jpg",
+      "https://media.rawg.io/media/screenshots/14d/14d78e9cbb8f898c5453297ef2d956b6.jpg",
+      "https://media.rawg.io/media/screenshots/897/897e195ebf8dfae04293b79cd7f7fe7d.jpg",
+      "https://media.rawg.io/media/screenshots/bc6/bc65f7dcee3d4dd2b0692deeb37f7518.jpg"
     ],
     "desc": "persona 4 revival",
     "source": "rawg_auto"
@@ -4675,6 +4683,41 @@
       "https://media.rawg.io/media/screenshots/0da/0da010992240dd70ba0886a3aa4a20a6.jpg"
     ],
     "desc": "tormentum ii",
+    "source": "rawg_auto"
+  },
+  {
+    "id": "rawg_1020791",
+    "name": "Dice Hoarder",
+    "type": "release",
+    "genres": [
+      "独立游戏"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "releases": [
+      {
+        "region": "GLOBAL",
+        "date": "2026-11-13"
+      },
+      {
+        "region": "CN",
+        "date": "2026-11-13"
+      }
+    ],
+    "expectScore": null,
+    "scoreSource": "暂无",
+    "popularity": 1,
+    "rating": "teen",
+    "cover": "https://media.rawg.io/media/screenshots/ebb/ebb77e7714fafa7e12d488e15e8a89e0.jpg",
+    "screenshots": [
+      "https://media.rawg.io/media/screenshots/20f/20f3657459e8b0faa055572f74998289.jpg",
+      "https://media.rawg.io/media/screenshots/f7f/f7f06a416104a9bcb38e64c5773ae3cb.jpg",
+      "https://media.rawg.io/media/screenshots/f3b/f3bf8f025c283bd2d8309a1da97263bb.jpg",
+      "https://media.rawg.io/media/screenshots/fe0/fe0f1f75cd6d431e4966663643ebdce5.jpg",
+      "https://media.rawg.io/media/screenshots/ebb/ebb77e7714fafa7e12d488e15e8a89e0.jpg"
+    ],
+    "desc": "dice hoarder",
     "source": "rawg_auto"
   },
   {
@@ -5198,41 +5241,6 @@
       "https://media.rawg.io/media/screenshots/6d4/6d412347fff41b0546856727d51f3667.jpg"
     ],
     "desc": "tukoni forest keepers",
-    "source": "rawg_auto"
-  },
-  {
-    "id": "rawg_1020791",
-    "name": "Dice Hoarder",
-    "type": "release",
-    "genres": [
-      "独立游戏"
-    ],
-    "platforms": [
-      "PC"
-    ],
-    "releases": [
-      {
-        "region": "GLOBAL",
-        "date": "2026-11-13"
-      },
-      {
-        "region": "CN",
-        "date": "2026-11-13"
-      }
-    ],
-    "expectScore": null,
-    "scoreSource": "暂无",
-    "popularity": 0,
-    "rating": "teen",
-    "cover": "https://media.rawg.io/media/screenshots/ebb/ebb77e7714fafa7e12d488e15e8a89e0.jpg",
-    "screenshots": [
-      "https://media.rawg.io/media/screenshots/20f/20f3657459e8b0faa055572f74998289.jpg",
-      "https://media.rawg.io/media/screenshots/f7f/f7f06a416104a9bcb38e64c5773ae3cb.jpg",
-      "https://media.rawg.io/media/screenshots/f3b/f3bf8f025c283bd2d8309a1da97263bb.jpg",
-      "https://media.rawg.io/media/screenshots/fe0/fe0f1f75cd6d431e4966663643ebdce5.jpg",
-      "https://media.rawg.io/media/screenshots/ebb/ebb77e7714fafa7e12d488e15e8a89e0.jpg"
-    ],
-    "desc": "dice hoarder",
     "source": "rawg_auto"
   },
   {
